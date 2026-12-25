@@ -1,0 +1,774 @@
+# Simbol translations: 한국어 (Korean) (ko)
+#
+# One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
+# Keep every {} : a number or a name goes there. You may move it within the sentence,
+# or write {0}, {1}... to put the values in another order.
+# Lines starting with # are comments. Text with no line here shows in English.
+# Don't translate Simbol, Windows, or names of other products.
++{} background	+{} 백그라운드
++{} more	+{}개 더
+0 min	0분
+1 event	일정 1개
+7 days	7일
+A note before events	일정 전 알림
+A thin strip at the end of the dock	독 끝의 얇은 막대
+AI	AI
+About this PC	이 PC 정보
+Accent colour	강조 색
+Accessibility	접근성
+Activation	정품 인증
+Add a time, like 6pm or tomorrow	시간을 추가하세요(예: 6pm, tomorrow)
+Airplane mode	비행기 모드
+All	전체
+All apps	모든 앱
+All day	종일
+Allow it in Windows Settings › Privacy & security › Notifications	Windows 설정 › 개인 정보 및 보안 › 알림에서 허용하세요
+Alt+`	Alt+`
+Alt+Space	Alt+Space
+Always	항상
+Animation speed	애니메이션 속도
+Anime	애니
+App	앱
+Appearance	외관
+Apps listed in the Task Manager tab	작업 관리자 탭에 표시되는 앱
+Apps on each screen	화면별 앱
+Apps, Windows settings and your files, by name	앱, Windows 설정, 파일을 이름으로 검색
+Area	영역
+Auto	자동
+Auto-hide	자동 숨기기
+Background	배경
+Battery opens	배터리 클릭 시
+Behaviour	동작
+Black	검정
+Bluetooth	Bluetooth
+Bluetooth and devices	Bluetooth 및 장치
+Bluetooth devices	Bluetooth 장치
+Bluetooth is off	Bluetooth가 꺼져 있음
+Bottom	아래쪽
+Brightness	밝기
+Built-in screen	내장 화면
+Click	클릭
+Ctrl+Shift+Space	Ctrl+Shift+Space
+Device Manager	장치 관리자
+Disk Management	디스크 관리
+Environment variables	환경 변수
+Group Policy	그룹 정책
+Hover	마우스 올리기
+Local Security Policy	로컬 보안 정책
+Network connections	네트워크 연결
+Open island	아일랜드 열기
+Open island key	아일랜드 열기 키
+Opens or closes the island from any app	어떤 앱에서든 아일랜드를 열거나 닫습니다
+Point at the closed island, or click it	닫힌 아일랜드에 마우스를 올리거나 클릭하세요
+Power plans	전원 관리 옵션
+Programs and Features	프로그램 및 기능
+Screen {}	화면 {}
+Brightness can't be changed on this screen	이 화면에서는 밝기를 변경할 수 없습니다
+Busy	바쁨
+CPU	CPU
+Calendar	캘린더
+Calm	차분함
+Camera	카메라
+Can't be read	읽을 수 없음
+Cancel	취소
+Caps Lock	Caps Lock
+Cast	캐스트
+Change	변경
+Changing…	변경 중…
+Check for updates	업데이트 확인
+Checking the link…	링크 확인 중…
+Choose files	파일 선택
+City	도시
+Clear	지우기
+Clear all	모두 지우기
+Clear all?	모두 지울까요?
+Clear unpinned?	고정 안 된 항목을 지울까요?
+Clear?	지울까요?
+Clicking an item also pastes it where you were typing	항목을 클릭하면 입력하던 곳에 바로 붙여 넣습니다
+Clipboard	클립보드
+Clipboard history	클립보드 기록
+Clipboard history, screenshots and wallpapers	클립보드 기록, 스크린샷, 배경 화면
+Clipboard settings	클립보드 설정
+Clock	시계
+Clock on the dock	독에 시계 표시
+Close	닫기
+Close after leaving	벗어난 후 닫기
+Close all windows	모든 창 닫기
+Close window	창 닫기
+Closed corners	닫힘 상태 모서리
+Closed height	닫힘 상태 높이
+Clock size	시계 크기
+Closed width	닫힘 상태 너비
+Closing…	닫는 중…
+Cloudy	흐림
+Color filters	색 필터
+Colors	색
+Colours of the island	아일랜드 색상
+Connect	연결
+Connected	연결됨
+Connected, secured	연결됨, 보안
+Convert	변환
+Convert files	파일 변환
+Converted	변환됨
+Copied, and kept in the Tools tab	복사됨, 도구 탭에 보관됨
+Copy	복사
+Copy screenshots	스크린샷 복사
+Copy text, links, pictures or files and they show up here	텍스트, 링크, 사진, 파일을 복사하면 여기에 표시됩니다
+Copy the ICS link, then press Paste link.	ICS 링크를 복사한 다음 링크 붙여넣기를 누르세요.
+Copy the link, then press Paste link.	링크를 복사한 다음 링크 붙여넣기를 누르세요.
+Copy “Secret address in iCal format”, then press Paste link.	“iCal 형식의 비공개 주소”를 복사한 다음 링크 붙여넣기를 누르세요.
+Couldn't be opened	열 수 없음
+Couldn't keep a copy of your own wallpaper, so nothing was changed	현재 배경 화면의 사본을 보관할 수 없어 아무것도 변경하지 않았습니다
+Couldn't save the picture	사진을 저장할 수 없습니다
+Couldn't save the picture: {}	사진을 저장할 수 없습니다: {}
+Counts an app's new notifications on its icon	앱 아이콘에 새 알림 수를 표시합니다
+Ctrl+Print Screen	Ctrl+Print Screen
+Ctrl+Shift+S	Ctrl+Shift+S
+Ctrl+Space	Ctrl+Space
+DISK	디스크
+Daily	매일
+Data & about	데이터 및 정보
+Data folder	데이터 폴더
+Data usage	데이터 사용량
+Date and time	날짜 및 시간
+Date on the island's clock	아일랜드 시계의 날짜
+Day and month	일과 월
+Default apps	기본 앱
+Delete it?	삭제할까요?
+Delete settings and history too	설정과 기록도 삭제
+Disconnect	연결 끊기
+Display	디스플레이
+Drag all	모두 끌기
+Drag over an area, or click a window  ·  Enter takes everything  ·  Esc	영역을 드래그하거나 창을 클릭  ·  Enter: 전체 화면  ·  Esc
+Drive {}	드라이브 {}
+Drives	드라이브
+Drizzle	이슬비
+Drop files here	여기에 파일 놓기
+Drop pictures, videos or documents here	사진, 동영상, 문서를 여기에 놓으세요
+Duplicate	복제
+Dynamic Island and dock	다이내믹 아일랜드와 독
+Empty pill	빈 캡슐
+End	끝내기
+Energy saver	에너지 절약
+Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes	Enter: 열기  ·  Ctrl+Enter: 폴더 표시  ·  Esc: 닫기
+Events from the calendars you use	사용하는 캘린더의 일정
+Every screen	모든 화면
+Extend	확장
+Fetched from LRCLIB using only the song title and artist	곡 제목과 아티스트만 사용해 LRCLIB에서 가져옵니다
+File shelf	파일 선반
+Files	파일
+Find “Calendar Subscription URL” (or a project's “Project calendar feed”).	“Calendar Subscription URL”(또는 프로젝트의 “Project calendar feed”)을 찾으세요.
+Floating	띄우기
+Floating shape only	띄우기 모양에만 적용
+Fog	안개
+Folder	폴더
+Folder with 1 item	항목 1개가 있는 폴더
+Folder with 10,000 items or more	항목 10,000개 이상이 있는 폴더
+Folder with {} items	항목 {}개가 있는 폴더
+Follow mouse	마우스 따라가기
+Fonts	글꼴
+For the weather in the Widgets tab	위젯 탭의 날씨에 사용
+Force end	강제 종료
+Forest	숲
+Found 1 event in {} ✓	{}에서 일정 1개를 찾음 ✓
+Found {} events in {} ✓	{1}에서 일정 {0}개를 찾음 ✓
+From the section you switch "Daily" on for in the Wallpapers tab	배경 화면 탭에서 "매일"을 켠 섹션에서 가져옵니다
+GPU	GPU
+Game Mode	게임 모드
+Games and videos get the whole screen	게임과 동영상이 화면 전체를 사용합니다
+Gap from edge	가장자리와의 간격
+Gap from top	위쪽과의 간격
+General	일반
+Get LibreOffice	LibreOffice 받기
+Getting today's pictures…	오늘의 사진 가져오는 중…
+Ghibli	Ghibli
+GitHub couldn't be asked	GitHub에 확인할 수 없습니다
+Glass	유리
+Google Calendar, Outlook or Todoist, by their secret link	Google Calendar, Outlook, Todoist의 비공개 링크로
+Graphite	그래파이트
+Hang from the edge like the notch, or float above it	노치처럼 가장자리에 붙이거나 위에 띄웁니다
+Hanging	매달기
+Hanging joins the top edge like a laptop notch	매달기는 노트북 노치처럼 위쪽 가장자리에 붙습니다
+Heavy rain	폭우
+Hidden (password). Click to copy it again.	숨김(암호). 클릭하면 다시 복사합니다.
+Hidden on screen and encrypted for your Windows account	화면에서 숨기고 Windows 계정용으로 암호화합니다
+Hide in fullscreen	전체 화면에서 숨기기
+Hide the dock	독 숨기기
+Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.	켜져 있는 동안 Windows 작업 표시줄을 숨깁니다. 독을 마우스 오른쪽 단추로 클릭해 Windows 작업 표시줄 표시를 선택하세요.
+Hold it down and drag	누른 채로 끌어 놓으세요
+How fast the dock moves	독이 움직이는 속도
+How large the app icons are	앱 아이콘 크기
+How long the pointer rests before it opens	열리기 전 포인터를 올려 둘 시간
+How long volume, caps lock… popups stay	볼륨, Caps Lock… 팝업이 표시되는 시간
+How quickly the island opens and closes	아일랜드가 열리고 닫히는 속도
+How thick the dock is	독 두께
+How thick the line is over maximised windows	최대화된 창 위에 표시되는 선의 두께
+Icon size	아이콘 크기
+Icon zoom	아이콘 확대
+Icons grow under the pointer	포인터 아래의 아이콘이 커집니다
+Images	이미지
+In Explorer and on the desktop; arrow keys go on, Space or Esc closes	파일 탐색기와 바탕 화면에서 사용, 화살표 키로 이동, Space 또는 Esc로 닫기
+In {} days	{}일 후
+Install	설치
+Install and restart	설치 후 다시 시작
+Install update	업데이트 설치
+Installed apps	설치된 앱
+Installing. Windows asks for your permission for notifications…	설치 중입니다. Windows에서 알림 권한을 요청합니다…
+Installing…	설치 중…
+Into Word it needs Office or LibreOffice	Word로 변환하려면 Office 또는 LibreOffice가 필요합니다
+Into another format	다른 형식으로
+Island	아일랜드
+Island in the music's colour	음악 색상의 아일랜드
+It couldn't be put in that folder: {}	해당 폴더에 넣을 수 없습니다: {}
+It couldn't be saved	스크린샷을 저장할 수 없습니다
+It couldn't be started: {}	시작할 수 없습니다: {}
+It is in {}	위치: {}
+It starts with Windows, for this account only.	이 계정에서만 Windows와 함께 시작됩니다.
+It stays on your PC. Off in Settings, Tabs.	데이터는 이 PC에만 저장됩니다. 설정 › 탭에서 기록을 끌 수 있습니다.
+Items to keep	보관할 항목 수
+Its settings and history are gone too.	설정과 기록도 삭제되었습니다.
+Its settings are kept for the next time.	설정은 다음에 사용할 수 있도록 보관됩니다.
+Keep on the shelf	선반에 보관
+Keep password copies	복사한 암호 보관
+Keep pill	캡슐 유지
+Keep what you copy	복사한 항목 보관
+Kept in the Tools tab	도구 탭에 보관됨
+Language	언어
+Language and region	언어 및 지역
+Last: {}	마지막: {}
+Last: {} · {}	마지막: {} · {}
+Left	왼쪽
+LibreOffice couldn't convert that file	LibreOffice에서 이 파일을 변환할 수 없습니다
+LibreOffice isn't there any more	LibreOffice를 더 이상 찾을 수 없습니다
+LibreOffice took too long	LibreOffice가 너무 오래 걸렸습니다
+Light	밝게
+Links	링크
+Live captions	실시간 자막
+Loading controls…	컨트롤 불러오는 중…
+Location	위치
+Lock screen	잠금 화면
+Look for updates	업데이트 찾기
+Looking outside…	바깥 날씨 확인 중…
+Looking…	찾는 중…
+Looking… Windows may ask for your location first	찾는 중… Windows에서 먼저 위치를 물을 수 있습니다
+Lower shows more of what is behind the island and the dock	낮출수록 아일랜드와 독 뒤가 더 잘 보입니다
+Lyrics and colours while something plays	재생 중 가사와 색상
+Magnifier	돋보기
+Main screen	기본 화면
+Make it…	변환 형식…
+Make them… (one PDF for all)	변환 형식… (모두 PDF 하나로)
+Measuring…	측정 중…
+Memory	메모리
+Microphone	마이크
+Microphone in use	마이크 사용 중
+Microphone is muted	마이크 음소거됨
+Microphone mute	마이크 음소거
+Microphone on the dock	독에 마이크 표시
+Minimal	미니멀
+Mirror Windows notifications in the island	아일랜드에 Windows 알림 표시
+Mobile hotspot	모바일 핫스팟
+Mobile hotspot isn't available on this connection	이 연결에서는 모바일 핫스팟을 사용할 수 없습니다
+Mono audio	모노 오디오
+More Bluetooth settings	추가 Bluetooth 설정
+More Wi-Fi settings	추가 Wi-Fi 설정
+More accessibility settings	추가 접근성 설정
+More apps	앱 더 보기
+More display settings	추가 디스플레이 설정
+More files	파일 더 보기
+Mostly clear	대체로 맑음
+Mouse	마우스
+Move	이동
+Multitasking	멀티태스킹
+Music	음악
+Muted	음소거됨
+Muted apps	음소거된 앱
+NET	네트워크
+NPU	NPU
+Narrator	내레이터
+Nature	자연
+Nearby sharing	근거리 공유
+Needs Office or LibreOffice (free)	Office 또는 LibreOffice(무료) 필요
+Needs a password: opening Windows' Wi-Fi list	암호가 필요합니다: Windows Wi-Fi 목록을 엽니다
+Network and internet	네트워크 및 인터넷
+New note	새 메모
+New notifications drop down from the island	새 알림이 아일랜드에서 내려옵니다
+New notifications from your apps show up here	앱의 새 알림이 여기에 표시됩니다
+New wallpaper every day	매일 새 배경 화면
+Next to the original, which is unchanged	원본 옆에 저장(원본은 그대로)
+Next: {}	다음: {}
+Night light	야간 모드
+Night light can't be changed on this Windows build	이 Windows 빌드에서는 야간 모드를 변경할 수 없습니다
+No Wi-Fi adapter	Wi-Fi 어댑터 없음
+No lyrics for this track	이 곡의 가사가 없습니다
+No matches	일치 항목 없음
+No more fit	더 이상 추가할 수 없음
+No networks found	네트워크를 찾을 수 없음
+No output device	출력 장치 없음
+No paired devices	페어링된 장치 없음
+No place by that name	해당 이름의 장소가 없습니다
+No screenshot	스크린샷 캡처 실패
+No sound device	사운드 장치 없음
+No wireless displays found	무선 디스플레이를 찾을 수 없음
+None. Use the bell-off button on a notification to mute its app.	없음. 알림의 종 끄기 단추를 눌러 해당 앱을 음소거하세요.
+Normal	보통
+Not adjustable on this screen	이 화면에서는 조정할 수 없음
+Not all converted	일부만 변환됨
+Not available	사용할 수 없음
+Not converted	변환되지 않음
+Not converted: {}	변환되지 않음: {}
+Not converted: {} and {} more	변환되지 않음: {} 외 {}개
+Not read yet	아직 읽지 않음
+Not set up	설정되지 않음
+Not saved. Simbol can't write to its folder: {}	저장되지 않았습니다. Simbol 폴더에 쓸 수 없습니다: {}
+Not saved. There is a mistake in config.toml.	저장되지 않았습니다. config.toml에 오류가 있습니다.
+Not supported on this Windows build	이 Windows 빌드에서는 지원되지 않음
+Not there now	지금은 없음
+Notch	노치
+Notes	메모
+Nothing came out of that file	변환된 파일이 생성되지 않았습니다
+Nothing copied yet	아직 복사한 항목이 없습니다
+Nothing counted here yet	아직 기록된 화면 사용 시간이 없습니다
+Nothing on this day	이날 일정 없음
+Nothing playing	재생 중인 항목 없음
+Notification access is off	알림 액세스가 꺼져 있음
+Notifications	알림
+Notifications aren't set up: {}. You can do it later in the Notifications tab.	알림이 설정되지 않았습니다: {}. 나중에 알림 탭에서 설정할 수 있습니다.
+Notifications couldn't be set up: {}	알림을 설정할 수 없습니다: {}
+Notifications in the island	아일랜드 알림
+Notifications need your permission	알림을 표시하려면 권한이 필요합니다
+Notifications: not set up yet: see the Notifications tab	알림: 아직 설정되지 않음: 알림 탭을 확인하세요
+Notifications: set up	알림: 설정됨
+Ocean	바다
+Of the words in the island, the dock and Settings	아일랜드, 독, 설정에 표시되는 언어
+Off	끔
+Off: nothing is counted. It never leaves your PC.	탭을 끄면 화면 사용 시간을 기록하지 않습니다. 데이터는 이 PC에만 저장됩니다.
+Office couldn't be started	Office를 시작할 수 없습니다
+Office couldn't convert that file	Office에서 이 파일을 변환할 수 없습니다
+Office took too long	Office가 너무 오래 걸렸습니다
+On	켬
+On GitHub, every hour; they are installed when you say so	GitHub에서 1시간마다 확인하며, 원할 때 설치됩니다
+On the island, 10 minutes before each one starts	각 일정 시작 10분 전에 아일랜드에 표시
+On the left, under “Settings for my calendars”, pick a calendar.	왼쪽의 “내 캘린더의 설정”에서 캘린더를 선택하세요.
+One moment	잠시만 기다려 주세요
+Only icons on the buttons	버튼에는 아이콘만
+Only open apps	열린 앱만
+Only read: Simbol never changes your calendar.	읽기 전용: Simbol는 캘린더를 변경하지 않습니다.
+Only that screen's	해당 화면의 앱만
+Opacity	불투명도
+Open	열기
+Open Google Calendar's settings with the button below.	아래 단추로 Google Calendar 설정을 여세요.
+Open Outlook's shared calendar settings with the button below.	아래 단추로 Outlook의 공유 캘린더 설정을 여세요.
+Open Simbol when you sign in	로그인할 때 Simbol 열기
+Open Todoist's integration settings with the button below.	아래 단추로 Todoist의 통합 설정을 여세요.
+Open after hovering	마우스를 올린 후 열기
+Open config file	구성 파일 열기
+Open corners	열림 상태 모서리
+Open data folder	데이터 폴더 열기
+Open height	열림 상태 높이
+Open width	열림 상태 너비
+Open {}	{} 열기
+Opens Windows' search	Windows 검색을 엽니다
+Opens the Search tab from any app	어느 앱에서나 검색 탭을 엽니다
+Over maximised windows	최대화된 창 위에서
+PC screen only	PC 화면만
+Paired	페어링됨
+Partly cloudy	구름 조금
+Paste link	링크 붙여넣기
+Paste on click	클릭하면 붙여넣기
+Pause notch	노치 일시 중지
+Paused	일시 중지됨
+Permission wasn't given	권한이 부여되지 않았습니다
+Photos	사진
+Pick an area or a window, from any app	어느 앱에서나 영역이나 창을 선택
+Pin to taskbar	작업 표시줄에 고정
+Pinned items are always kept	고정된 항목은 항상 보관됩니다
+Simbol Settings	Simbol 설정
+Simbol Setup	Simbol 설치
+Simbol is removed	Simbol가 제거되었습니다
+Simbol is running	Simbol가 실행 중입니다
+Simbol is still in use: {}	Simbol가 아직 사용 중입니다: {}
+Simbol is still running and couldn't be closed: {}	Simbol가 아직 실행 중이며 닫을 수 없습니다: {}
+Simbol isn't in that folder any more	Simbol가 더 이상 그 폴더에 없습니다
+Simbol needs Windows 11, or Windows 10 version 2004 or later.	Simbol를 사용하려면 Windows 11 또는 Windows 10 버전 2004 이상이 필요합니다.
+Simbol's controls on the island, or Windows' quick settings	아일랜드의 Simbol 컨트롤 또는 Windows 빠른 설정
+Simbol's own dock	Simbol 전용 독
+Popup time	팝업 표시 시간
+Popups	팝업
+Power and battery	전원 및 배터리
+Press Enter to save	Enter를 눌러 저장
+Preview files with Space	Space로 파일 미리 보기
+Printers and scanners	프린터 및 스캐너
+Privacy and security	개인 정보 및 보안
+Project	프로젝트
+Project page	프로젝트 페이지
+Push the pointer against the edge to bring the dock back	포인터를 가장자리로 밀면 독이 다시 나타납니다
+Quick	빠름
+Quick Controls	빠른 컨트롤
+Quit	종료
+RAM	RAM
+Rain	비
+Recent	최근 항목
+Recovery	복구
+Reminder	미리 알림
+Remote Desktop	원격 데스크톱
+Remove	제거
+Remove Simbol	Simbol 제거
+Remove Simbol from this PC?	이 PC에서 Simbol를 제거할까요?
+Removing. Windows may ask for your permission…	제거 중입니다. Windows에서 권한을 요청할 수 있습니다…
+Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	화면 위쪽의 아일랜드에 포인터를 올리면 열립니다. Windows와 함께 시작되며, 이 옵션을 비롯한 모든 항목은 설정에 있습니다.
+Restart	다시 시작
+Right	오른쪽
+Rose	로즈
+Same as Windows	Windows와 동일
+Saved as {}	{}(으)로 저장됨
+Saved just now	방금 저장됨
+Saved {} ago	{} 전에 저장됨
+Say Yes when Windows asks	Windows에서 물으면 예를 선택하세요
+Screen	화면
+Screen time	화면 사용 시간
+Screens	화면
+Screenshot	스크린샷
+Screenshot key	스크린샷 키
+Screenshot taken	스크린샷을 찍었습니다
+Search	검색
+Search key	검색 키
+Search on the dock	독에 검색 표시
+Search the web for “{}”	웹에서 “{}” 검색
+Second screen only	두 번째 화면만
+Secured	보안
+Set up	설정
+Setting up	설정 중
+Settings	설정
+Settings and clipboard history live here	설정과 클립보드 기록이 여기에 저장됩니다
+Settings error	설정 오류
+Shape	모양
+Show Windows taskbar	Windows 작업 표시줄 표시
+Show Windows' taskbar	Windows 작업 표시줄 표시
+Show desktop	바탕 화면 보기
+Show hidden icons	숨겨진 아이콘 표시
+Show it	폴더에서 보기
+Show notch	노치 표시
+Show notifications	알림 표시
+Show tray icon	트레이 아이콘 표시
+Showers	소나기
+Shown beside the time; Windows means your short date	시간 옆에 표시됩니다. Windows는 간단한 날짜 형식입니다
+Shows when it's muted or in use; a click opens its settings	마이크가 음소거 상태이거나 사용 중일 때 표시됩니다. 클릭하면 마이크 설정이 열립니다
+Shrink to a thin line so it never covers tabs	탭을 가리지 않도록 얇은 선으로 줄어듭니다
+Side	위치
+Sign-in options	로그인 옵션
+Size	크기
+Snow	눈
+Solid when closed	닫혔을 때 불투명
+Some files are still in use: {}	일부 파일이 아직 사용 중입니다: {}
+Sound	소리
+Sound devices	사운드 장치
+Sound output	소리 출력
+Space	우주
+Space between an island dock and the screen edge	아일랜드형 독과 화면 가장자리 사이의 간격
+Speakers	스피커
+Start	시작
+Start settings	시작 설정
+Start with Windows	Windows와 함께 시작
+Startup apps	시작 앱
+Startup, updates and where the island shows	시작, 업데이트, 아일랜드 표시 위치
+Sticky keys	고정 키
+Sticky keys aren't available	고정 키를 사용할 수 없습니다
+Stopped; the rest wasn't converted	중지됨. 나머지는 변환되지 않았습니다
+Storage	저장소
+Sunset	노을
+Synced lyrics	동기화된 가사
+System properties	시스템 속성
+Tabs	탭
+Task Manager	작업 관리자
+Task Manager order	작업 관리자 정렬
+Task Manager rows	작업 관리자 행 수
+Taskbar	작업 표시줄
+Taskbar settings	작업 표시줄 설정
+Tasks	작업
+Temperature	온도
+Text	텍스트
+Text size	텍스트 크기
+That PDF can't be read	이 PDF를 읽을 수 없습니다
+That calendar is here already.	이미 추가된 캘린더입니다.
+That device can only be connected from Windows' Bluetooth settings	이 장치는 Windows Bluetooth 설정에서만 연결할 수 있습니다
+That didn't work	실패했습니다
+That file can't be read	이 파일을 읽을 수 없습니다
+That file has a password	이 파일은 암호로 보호되어 있습니다
+That file has no name	이 파일에 이름이 없습니다
+That folder can't be written to	이 폴더에 쓸 수 없습니다
+That isn't a calendar link: copy the link first, then press Paste link.	캘린더 링크가 아닙니다: 먼저 링크를 복사한 다음 링크 붙여넣기를 누르세요.
+That kind of file can't be converted	이 종류의 파일은 변환할 수 없습니다
+That link gives a web page, not a calendar: copy the secret (iCal) address.	이 링크는 캘린더가 아닌 웹 페이지입니다: 비공개(iCal) 주소를 복사하세요.
+That picture couldn't be written	이 사진을 저장할 수 없습니다
+That time is over	이미 지난 시간입니다
+The dock sits in the middle of this edge	독이 이 가장자리의 가운데에 놓입니다
+The last ones show here	최근 스크린샷이 여기에 표시됩니다
+The link didn't answer: check the internet connection, or copy it again.	링크가 응답하지 않습니다: 인터넷 연결을 확인하거나 다시 복사하세요.
+The notch already shows the time when nothing is playing	재생 중인 항목이 없으면 노치에 이미 시간이 표시됩니다
+The picture service didn't answer	사진 서비스가 응답하지 않습니다
+The shelf is full	선반이 가득 찼습니다
+The update couldn't be put in place. Nothing has changed.	업데이트를 적용할 수 없습니다. 변경된 내용은 없습니다.
+The update is being fetched again	업데이트를 다시 받는 중입니다
+The weather service didn't answer	날씨 서비스가 응답하지 않습니다
+The window couldn't be opened.	창을 열 수 없습니다.
+Theme	테마
+Theme, shape and size of the island	아일랜드의 테마, 모양, 크기
+Themes	테마
+Themes without an accent of their own use it, and follow when it changes	자체 강조 색이 없는 테마는 이 색을 쓰고, 바뀌면 따라갑니다
+Then go to another folder or app and drag them out again	그런 다음 다른 폴더나 앱으로 가서 다시 끌어 놓으세요
+There is no room for the pictures	사진을 저장할 공간이 없습니다
+There is no room to work in	임시 폴더를 만들 수 없습니다
+There is no update	업데이트가 없습니다
+There is no wallpaper of your own to go back to	되돌릴 기존 배경 화면이 없습니다
+These never pop up	이 앱의 알림은 아일랜드에 팝업으로 표시되지 않습니다
+Thin line	얇은 선
+Thin line thickness	얇은 선 두께
+This file can't be made into that format	이 파일은 해당 형식으로 변환할 수 없습니다
+This file can't be read: {}	이 파일을 읽을 수 없습니다: {}
+This file couldn't be converted	이 파일을 변환할 수 없습니다
+This file isn't whole ({} names)	이 파일이 완전하지 않습니다(이름 {}개)
+This is Simbol {}	Simbol {}입니다
+This is the newest	최신 버전입니다
+This needs Microsoft Office or LibreOffice	Microsoft Office 또는 LibreOffice가 필요합니다
+Thunderstorm	뇌우
+Time's up	시간 종료
+Timer	타이머
+To drag out again anywhere	어디로든 다시 끌어 놓을 수 있습니다
+To {}  ·  {}%	{}(으)로  ·  {}%
+Today	오늘
+Today {} to {}	오늘 {}~{}
+Today's	오늘
+Tomorrow	내일
+Tools	도구
+Top	위쪽
+Touchpad	터치패드
+Town or city	도시 또는 지역
+Troubleshoot	문제 해결
+Try again	다시 시도
+Try another word, or another tab	다른 단어나 다른 탭에서 찾아보세요
+Turn auto-hide off	자동 숨기기 끄기
+Turn auto-hide on	자동 숨기기 켜기
+Turn on location for desktop apps to see networks	네트워크를 보려면 데스크톱 앱의 위치 액세스를 켜세요
+Turn on the color filter shortcut in Settings once	설정에서 색 필터 바로 가기 키를 한 번 켜세요
+Type your town to see it here	지역을 입력하면 여기에 표시됩니다
+Typing	입력
+Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.	“일정 게시”에서 캘린더와 “모든 세부 정보를 볼 수 있음”을 선택한 다음 게시를 누르세요.
+Under the record: the apps' icons, without their names	레코드 아래: 앱 아이콘만, 이름 없이
+Unknown title	알 수 없는 제목
+Unpin from taskbar	작업 표시줄에서 제거
+Unread badges	읽지 않음 배지
+Until {}	{}까지
+Untitled window	제목 없는 창
+Up to 8 calendars can be followed.	캘린더는 최대 8개까지 추가할 수 있습니다.
+Update	업데이트
+Update ready	업데이트 준비됨
+Updated	업데이트됨
+Updates	업데이트
+Updates come from the Microsoft Store	업데이트는 Microsoft Store에서 제공됩니다
+Use Simbol's taskbar	Simbol 작업 표시줄 사용
+VPN	VPN
+Version {}	버전 {}
+Violet	바이올렛
+Voice access	음성 액세스
+Volume	볼륨
+Volume mixer	볼륨 믹서
+Wait for this one first	먼저 이 작업이 끝날 때까지 기다리세요
+Wallpaper	배경 화면
+Wallpapers	배경 화면
+Weather	날씨
+What drops down from the island	아일랜드에서 내려오는 항목
+What the closed island shows	닫힌 아일랜드에 표시할 내용
+What you copy, kept for later	복사한 항목을 나중을 위해 보관
+Whatever you start shows up here	재생하는 음악이 여기에 표시됩니다
+When nothing is playing	재생 중이 아닐 때
+Where Simbol goes	Simbol 설치 위치
+Where things are kept, and the version	저장 위치 및 버전
+Which monitor shows the island	아일랜드를 표시할 모니터
+Which tabs the open island has, and their keys	열린 아일랜드의 탭과 단축키
+While something plays	재생 중일 때
+Wi-Fi	Wi-Fi
+Wi-Fi is off	Wi-Fi가 꺼져 있음
+Widgets	위젯
+Windows	Windows
+Windows Security	Windows 보안
+Windows Update	Windows 업데이트
+Windows accent colour	Windows 강조 색
+Windows asks for your permission once	Windows에서 권한을 한 번 요청합니다
+Windows asks once; Simbol then restarts	Windows에서 한 번 물은 후 Simbol가 다시 시작됩니다
+Windows behind don't show through; music colours still do	뒤의 창은 비치지 않지만 음악 색상은 계속 표시됩니다
+Windows can't read that picture	Windows에서 이 사진을 읽을 수 없습니다
+Windows couldn't join {}	Windows에서 {}에 연결할 수 없습니다
+Windows couldn't list Wi-Fi networks	Windows에서 Wi-Fi 네트워크 목록을 가져올 수 없습니다
+Windows couldn't switch the display mode	Windows에서 디스플레이 모드를 전환할 수 없습니다
+Windows didn't allow it just now	Windows에서 방금 허용하지 않았습니다
+Windows didn't change the mobile hotspot	Windows에서 모바일 핫스팟을 변경하지 않았습니다
+Windows didn't take the certificate	Windows에서 인증서를 받아들이지 않았습니다
+Windows didn't take the picture	Windows에서 사진을 적용하지 않았습니다
+Windows didn't turn {} on	Windows에서 {}을(를) 켜지 않았습니다
+Windows features	Windows 기능
+Windows has no support for this file's format	Windows에서 이 파일 형식을 지원하지 않습니다
+Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows에서 Bluetooth 장치를 찾지 못했습니다. Windows의 Bluetooth 페이지에서도 계속 검색 중이면 Windows에서 문제를 찾아볼 수 있습니다.
+Windows kept {} on	Windows에서 {}을(를) 켠 상태로 유지했습니다
+Windows notifications in the island	아일랜드의 Windows 알림
+Windows refused the change	Windows에서 변경을 거부했습니다
+Windows refused the change ({})	Windows에서 변경을 거부했습니다({})
+Windows tool	Windows 도구
+Windows' folder wasn't found	Windows 폴더를 찾을 수 없습니다
+Windows' picture support is missing	Windows의 사진 지원 기능이 없습니다
+Windows' search isn't running, so files are left out	Windows 검색이 실행되지 않아 파일은 제외됩니다
+With Auto-hide on	자동 숨기기가 켜져 있을 때
+With more than one screen	화면이 두 개 이상일 때
+Working on it…	처리 중…
+Write something down…	메모를 입력하세요…
+W{}	{}주차
+Yesterday	어제
+You're all caught up	모두 확인했습니다
+Your calendars	내 캘린더
+Your info	사용자 정보
+Your {} minute timer	{}분 타이머
+Yours	내 배경
+admin	관리자
+min	분
+not on this PC yet	아직 이 PC에 없음
+now	방금
+permission wasn't given	권한이 부여되지 않음
+there is no app to update	업데이트할 앱이 없음
+under 1 min	1분 미만
+{} PDFs	PDF {}개
+{} a day	하루 {}
+{} bytes	{}바이트
+{} days ago	{}일 전
+{} documents	문서 {}개
+{} events	일정 {}개
+{} files saved	파일 {}개 저장됨
+{} free	{} 사용 가능
+{} h	{}시간
+{} h {} min	{}시간 {}분
+{} is out of range	{}이(가) 범위를 벗어났습니다
+{} is ready	{} 준비됨
+{} is taken by another app. Pick other keys in Settings.	{}은(는) 다른 앱에서 사용 중입니다. 설정에서 다른 키를 선택하세요.
+{} min	{}분
+{} more, scroll here	{}개 더 있음, 여기서 스크롤
+{} on the shelf	선반에 {}개
+{} pictures	사진 {}개
+{} presentations	프레젠테이션 {}개
+{} sound files	오디오 파일 {}개
+{} spreadsheets	스프레드시트 {}개
+{} videos	동영상 {}개
+{} — {} windows	{} — 창 {}개
+{}, feels like {}	{}, 체감 {}
+{}: open the island and click Update	{}: 아일랜드를 열고 업데이트를 클릭하세요
+{}d	{}일
+{}h	{}시간
+{}m	{}분
+Open network	개방형 네트워크
+Clear sky	맑음
+Thin line while music plays	음악 재생 중에도 얇은 선
+The closed island stays a thin line; hover it to see the music	닫힌 아일랜드가 얇은 선으로 유지됩니다. 포인터를 올리면 음악이 보입니다
+Song title on the closed island	닫힌 아일랜드에 곡 제목 표시
+Wider while music plays, with the title and artist beside the cover	음악이 재생되는 동안 넓어지며 커버 옆에 제목과 아티스트를 표시
+Windows go under the dock	창이 독 아래까지 확장
+With Auto-hide off: maximised windows fill the screen	자동 숨기기가 꺼져 있을 때: 최대화된 창이 화면 전체를 채웁니다
+Line on Show desktop	바탕 화면 보기의 선
+Without it, the strip lights up only under the pointer	끄면 포인터를 올렸을 때만 표시됩니다
+Volume with the wheel	휠로 볼륨 조절
+Scroll over the dock to turn the volume	독 위에서 스크롤하여 볼륨을 조절합니다
+End task	작업 끝내기
+Keyboard language	키보드 언어
+Shown when you have more than one; a click switches	키보드 언어가 여러 개일 때 표시됩니다. 클릭하면 언어가 바뀝니다
+Start button	시작 단추
+The Windows logo in your accent colour, or in Windows' blue	Windows 로고를 강조 색 또는 Windows 파란색으로
+Windows blue	Windows 파란색
+Keep room for the island	아일랜드 공간 확보
+Maximised and snapped windows stop below it	최대화하거나 스냅한 창은 그 아래에서 멈춥니다
+Volume per app	앱별 볼륨
+No app is playing sound	소리를 내는 앱이 없습니다
+Length	길이
+Fitted to its apps, or along the whole edge like Windows' taskbar	앱에 맞추거나 Windows 작업 표시줄처럼 가장자리 전체로
+Fit	맞춤
+Full width	전체 너비
+Full over maximised windows	최대화된 창 위에서 전체 너비
+Network on the dock	독에 네트워크 표시
+Wi-Fi or cable; a click shows how fast it is	Wi-Fi 또는 유선 연결을 표시합니다. 클릭하면 네트워크 속도가 표시됩니다
+Network speed always shown	네트워크 속도 항상 표시
+Down and up beside the icon, every second	아이콘 옆에 다운로드와 업로드를 매초 표시
+Sound on the dock	독에 소리 표시
+Its level; a click opens the volume, the wheel over it turns it	음량을 표시합니다. 클릭하면 음량이 열리고, 위에서 휠을 돌리면 바뀝니다
+Quick settings	빠른 설정
+Wired	유선
+Not connected	연결되지 않음
+Mono	모노
+Quick settings button	빠른 설정 버튼
+Never	표시 안 함
+Add a reminder, e.g. Meeting 15:30	알림 추가 (예: 회의 15:30)
+Volume, Wi-Fi and more in one click	볼륨, Wi-Fi 등을 한 번의 클릭으로
+Desktop PCs only	데스크톱 PC만
+Find an app	앱 찾기
+No app matches	일치하는 앱 없음
+Apps not kept	제외된 앱
+Their copies stay out of the history	이 앱에서 복사한 내용은 기록에 남지 않습니다.
+None. Use the button on a clipboard item to skip its app.	없음. 클립보드 항목의 버튼을 눌러 복사한 원본 앱을 제외하세요.
+Ready to paste; each one is saved in your Screenshots folder too	바로 붙여넣기 가능, 스크린샷 폴더에도 저장됩니다
+Without it, right-click the island for Settings and Quit	없으면 아일랜드를 마우스 오른쪽 단추로 클릭해 설정과 종료
+AI apps on this PC, a website, or any program	이 PC의 AI 앱, 웹사이트 또는 모든 프로그램
+Add a task, e.g. Pay rent friday	할 일 추가 (예: 월세 내기 18:00)
+Add your own	직접 추가
+Apps show up here once they play something.	무언가를 재생하면 앱이 여기에 나타납니다.
+Assistants	어시스턴트
+Automatic	자동
+Click one to show or hide it in the AI tab	어시스턴트를 클릭하면 AI 탭에서 표시하거나 숨길 수 있습니다
+Click to add	클릭하여 추가
+It is in the AI tab already.	이미 AI 탭에 있는 어시스턴트입니다.
+Looking for apps on this PC…	이 PC에서 앱을 찾는 중…
+No AI apps found on this PC.	이 PC에서 AI 앱을 찾지 못했습니다.
+The AI apps on this PC are all in the AI tab.	이 PC의 AI 앱이 모두 이미 AI 탭에 있습니다.
+Nothing to do	할 일이 없습니다
+Or copy a website's link or a program's path, then press Paste link.	또는 웹사이트 링크나 프로그램 경로를 복사한 다음 링크 붙여넣기를 누르세요.
+Other screen	다른 화면
+Player to follow	우선 표시할 플레이어
+The AI tab is full: hide one to add another.	AI 탭이 가득 찼습니다. 새로 추가하려면 다른 어시스턴트를 숨기세요.
+The clipboard has no link or program path.	클립보드에 링크나 프로그램 경로가 없습니다.
+The one playing	재생 중인 앱
+Website	웹사이트
+Weekday	요일
+When several apps have music, the island shows this one	여러 앱에서 음악을 재생할 때 아일랜드에 표시할 플레이어를 선택합니다
+Which assistants the AI tab shows	AI 탭에 표시할 어시스턴트
+Pop up when Windows' banners are off	Windows 알림 배너를 꺼도 팝업 표시
+Turn off an app's banners in Windows to see it only here	아일랜드에서만 알림을 보려면 Windows에서 해당 앱의 알림 배너를 끄세요
+Support Simbol	Simbol 후원하기
+Start on the dock	독에 시작 단추
+Off: the Windows key still opens Start	끄기: Windows 키로 계속 시작을 열 수 있습니다
+Todo	할 일
+{} done	완료 {}개
+Clock while music plays	음악 재생 중에도 시계 표시
+On the closed island, between the cover and the bars	닫힌 아일랜드에서 커버와 막대 사이에 표시
+Disconnected	연결 끊김
+When a network connects or disconnects	네트워크가 연결되거나 끊길 때
+Bluetooth devices disconnecting	Bluetooth 장치 연결 끊김
+Frequent	자주 사용
+Pinned	고정됨
+Tray icons	트레이 아이콘
+Hidden	숨김
+Centred	가운데
+From the top	위에서
+Icons on a side dock	측면 독의 아이콘
+Start at the top and add below, or centred along the side	위에서 시작해 아래에 추가하거나 측면을 따라 가운데 정렬
+Player doesn't report progress	플레이어가 재생 진행률을 제공하지 않습니다
+Lyrics on closed island	닫힌 아일랜드에 가사 표시
+Show the current line on the closed island while playing	재생 중 닫힌 아일랜드에 현재 가사 줄을 표시합니다
+Always show clock in fullscreen	전체 화면에서도 시계 항상 표시
+Keeps the clock pill visible even when a fullscreen app is open	전체 화면 앱이 열려 있어도 시계 알약을 계속 표시합니다
+IME mode	IME 모드
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	중국어, 일본어, 한국어 키보드가 해당 문자와 영문 중 무엇을 입력하는지
+Which one?	어느 곳인가요?
+Backup	백업
+Settings, notes, tasks and reminders in one file	설정, 메모, 작업, 미리 알림을 파일 하나에
+Export	내보내기
+Restore	복원
+Restore and restart	복원하고 다시 시작
+Saved. Anyone who has the file can read the notes in it.	저장했습니다. 이 파일이 있는 사람은 안의 메모를 읽을 수 있습니다.
+This replaces your settings, notes, tasks and reminders.	지금의 설정, 메모, 작업, 미리 알림을 바꿉니다.
+The backup couldn't be saved.	백업을 저장하지 못했습니다.
+This is no Simbol backup, or it is damaged.	Simbol 백업이 아니거나 손상된 파일입니다.
+The backup couldn't be restored. Nothing was changed.	백업을 복원하지 못했습니다. 바뀐 것은 없습니다.
+Do not disturb	방해 금지

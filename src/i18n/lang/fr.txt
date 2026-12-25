@@ -1,0 +1,774 @@
+# Simbol translations: Français (French) (fr)
+#
+# One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
+# Keep every {} : a number or a name goes there. You may move it within the sentence,
+# or write {0}, {1}... to put the values in another order.
+# Lines starting with # are comments. Text with no line here shows in English.
+# Don't translate Simbol, Windows, or names of other products.
++{} background	+{} en arrière-plan
++{} more	+{} autres
+0 min	0 min
+1 event	1 événement
+7 days	7 jours
+A note before events	Une alerte avant les événements
+A thin strip at the end of the dock	Une fine bande au bout du dock
+AI	IA
+About this PC	Informations système
+Accent colour	Couleur d'accentuation
+Accessibility	Accessibilité
+Activation	Activation
+Add a time, like 6pm or tomorrow	Ajoutez une heure, comme 18:00 ou « tomorrow »
+Airplane mode	Mode Avion
+All	Tout
+All apps	Toutes les applications
+All day	Toute la journée
+Allow it in Windows Settings › Privacy & security › Notifications	Autorisez-le dans Paramètres Windows › Confidentialité et sécurité › Notifications
+Alt+`	Alt+`
+Alt+Space	Alt+Espace
+Always	Toujours
+Animation speed	Vitesse d'animation
+Anime	Anime
+App	Application
+Appearance	Apparence
+Apps listed in the Task Manager tab	Applications de l'onglet Gestionnaire des tâches
+Apps on each screen	Applications sur chaque écran
+Apps, Windows settings and your files, by name	Applications, paramètres Windows et vos fichiers, par nom
+Area	Zone
+Auto	Auto
+Auto-hide	Masquage auto
+Background	Arrière-plan
+Battery opens	La batterie ouvre
+Behaviour	Comportement
+Black	Noir
+Bluetooth	Bluetooth
+Bluetooth and devices	Bluetooth et appareils
+Bluetooth devices	Appareils Bluetooth
+Bluetooth is off	Bluetooth désactivé
+Bottom	Bas
+Brightness	Luminosité
+Built-in screen	Écran intégré
+Click	Cliquer
+Ctrl+Shift+Space	Ctrl+Maj+Espace
+Device Manager	Gestionnaire de périphériques
+Disk Management	Gestion des disques
+Environment variables	Variables d’environnement
+Group Policy	Stratégie de groupe
+Hover	Survoler
+Local Security Policy	Stratégie de sécurité locale
+Network connections	Connexions réseau
+Open island	Ouvrir l'îlot
+Open island key	Touche d'ouverture de l'îlot
+Opens or closes the island from any app	Ouvre ou ferme l'îlot depuis n'importe quelle application
+Point at the closed island, or click it	Pointer vers l'îlot fermé ou cliquer dessus
+Power plans	Modes de gestion de l’alimentation
+Programs and Features	Programmes et fonctionnalités
+Screen {}	Écran {}
+Brightness can't be changed on this screen	Impossible de modifier la luminosité de cet écran
+Busy	Occupé
+CPU	CPU
+Calendar	Calendrier
+Calm	Calme
+Camera	Caméra
+Can't be read	Illisible
+Cancel	Annuler
+Caps Lock	Verr. Maj
+Cast	Caster
+Change	Modifier
+Changing…	Modification…
+Check for updates	Rechercher des mises à jour
+Checking the link…	Vérification du lien…
+Choose files	Choisir des fichiers
+City	Ville
+Clear	Effacer
+Clear all	Tout effacer
+Clear all?	Tout effacer ?
+Clear unpinned?	Effacer les éléments non épinglés ?
+Clear?	Effacer ?
+Clicking an item also pastes it where you were typing	Cliquer sur un élément le colle aussi là où vous écriviez
+Clipboard	Presse-papiers
+Clipboard history	Historique du Presse-papiers
+Clipboard history, screenshots and wallpapers	Historique du Presse-papiers, captures d'écran et fonds d'écran
+Clipboard settings	Paramètres du Presse-papiers
+Clock	Horloge
+Clock on the dock	Horloge sur le dock
+Close	Fermer
+Close after leaving	Délai avant fermeture
+Close all windows	Fermer toutes les fenêtres
+Close window	Fermer la fenêtre
+Closed corners	Coins (fermé)
+Closed height	Hauteur (fermé)
+Clock size	Taille de l'horloge
+Closed width	Largeur (fermé)
+Closing…	Fermeture…
+Cloudy	Nuageux
+Color filters	Filtres de couleur
+Colors	Couleurs
+Colours of the island	Couleurs de l'îlot
+Connect	Se connecter
+Connected	Connecté
+Connected, secured	Connecté, sécurisé
+Convert	Convertir
+Convert files	Convertir des fichiers
+Converted	Converti
+Copied, and kept in the Tools tab	Copié et conservé dans l'onglet Outils
+Copy	Copier
+Copy screenshots	Copier les captures
+Copy text, links, pictures or files and they show up here	Copiez du texte, des liens, des images ou des fichiers : ils apparaîtront ici
+Copy the ICS link, then press Paste link.	Copiez le lien ICS, puis appuyez sur Coller le lien.
+Copy the link, then press Paste link.	Copiez le lien, puis appuyez sur Coller le lien.
+Copy “Secret address in iCal format”, then press Paste link.	Copiez « Adresse secrète au format iCal », puis appuyez sur Coller le lien.
+Couldn't be opened	Impossible d'ouvrir
+Couldn't keep a copy of your own wallpaper, so nothing was changed	Impossible de conserver une copie de votre fond d'écran : rien n'a été modifié
+Couldn't save the picture	Impossible d'enregistrer l'image
+Couldn't save the picture: {}	Impossible d'enregistrer l'image : {}
+Counts an app's new notifications on its icon	Affiche le nombre de nouvelles notifications sur l'icône de l'application
+Ctrl+Print Screen	Ctrl+Impr. écran
+Ctrl+Shift+S	Ctrl+Maj+S
+Ctrl+Space	Ctrl+Espace
+DISK	DISQUE
+Daily	Quotidien
+Data & about	Données et infos
+Data folder	Dossier de données
+Data usage	Utilisation des données
+Date and time	Date et heure
+Date on the island's clock	Date sur l'horloge de l'îlot
+Day and month	Jour et mois
+Default apps	Applications par défaut
+Delete it?	Le supprimer ?
+Delete settings and history too	Supprimer aussi les paramètres et l'historique
+Disconnect	Se déconnecter
+Display	Écran
+Drag all	Tout glisser
+Drag over an area, or click a window  ·  Enter takes everything  ·  Esc	Faites glisser sur une zone ou cliquez sur une fenêtre  ·  Entrée prend tout  ·  Échap
+Drive {}	Lecteur {}
+Drives	Lecteurs
+Drizzle	Bruine
+Drop files here	Déposez des fichiers ici
+Drop pictures, videos or documents here	Déposez des images, vidéos ou documents ici
+Duplicate	Dupliquer
+Dynamic Island and dock	Dynamic Island et dock
+Empty pill	Pilule vide
+End	Terminer
+Energy saver	Économiseur d'énergie
+Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes	Entrée ouvre  ·  Ctrl+Entrée affiche le dossier  ·  Échap ferme
+Events from the calendars you use	Événements de vos calendriers
+Every screen	Tous les écrans
+Extend	Étendre
+Fetched from LRCLIB using only the song title and artist	Récupérées sur LRCLIB à partir du titre et de l'artiste uniquement
+File shelf	Étagère à fichiers
+Files	Fichiers
+Find “Calendar Subscription URL” (or a project's “Project calendar feed”).	Trouvez « Calendar Subscription URL » (ou « Project calendar feed » pour un projet).
+Floating	Flottant
+Floating shape only	Forme flottante uniquement
+Fog	Brouillard
+Folder	Dossier
+Folder with 1 item	Dossier contenant 1 élément
+Folder with 10,000 items or more	Dossier contenant 10 000 éléments ou plus
+Folder with {} items	Dossier contenant {} éléments
+Follow mouse	Suivre la souris
+Fonts	Polices
+For the weather in the Widgets tab	Pour la météo de l'onglet Widgets
+Force end	Forcer l'arrêt
+Forest	Forêt
+Found 1 event in {} ✓	1 événement trouvé dans {} ✓
+Found {} events in {} ✓	{} événements trouvés dans {} ✓
+From the section you switch "Daily" on for in the Wallpapers tab	De la section où vous activez « Quotidien » dans l'onglet Fonds d'écran
+GPU	GPU
+Game Mode	Mode Jeu
+Games and videos get the whole screen	Les jeux et vidéos occupent tout l'écran
+Gap from edge	Écart du bord
+Gap from top	Écart du haut
+General	Général
+Get LibreOffice	Obtenir LibreOffice
+Getting today's pictures…	Récupération des images du jour…
+Ghibli	Ghibli
+GitHub couldn't be asked	Impossible de contacter GitHub
+Glass	Verre
+Google Calendar, Outlook or Todoist, by their secret link	Google Agenda, Outlook ou Todoist, via leur lien secret
+Graphite	Graphite
+Hang from the edge like the notch, or float above it	Accroché au bord comme l'encoche, ou flottant au-dessus
+Hanging	Suspendu
+Hanging joins the top edge like a laptop notch	Suspendu : collé au bord supérieur comme l'encoche d'un portable
+Heavy rain	Fortes pluies
+Hidden (password). Click to copy it again.	Masqué (mot de passe). Cliquez pour le recopier.
+Hidden on screen and encrypted for your Windows account	Masqués à l'écran et chiffrés pour votre compte Windows
+Hide in fullscreen	Masquer en plein écran
+Hide the dock	Masquer le dock
+Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.	Masque la barre des tâches Windows quand activé. Clic droit sur le dock pour Afficher la barre des tâches Windows.
+Hold it down and drag	Maintenez enfoncé et faites glisser
+How fast the dock moves	Vitesse de déplacement du dock
+How large the app icons are	Taille des icônes d'application
+How long the pointer rests before it opens	Durée de survol avant l'ouverture
+How long volume, caps lock… popups stay	Durée d'affichage des popups (volume, Verr. Maj…)
+How quickly the island opens and closes	Vitesse d'ouverture et de fermeture de l'îlot
+How thick the dock is	Épaisseur du dock
+How thick the line is over maximised windows	Épaisseur de la ligne sur les fenêtres agrandies
+Icon size	Taille des icônes
+Icon zoom	Zoom des icônes
+Icons grow under the pointer	Les icônes grossissent sous le pointeur
+Images	Images
+In Explorer and on the desktop; arrow keys go on, Space or Esc closes	Dans l'Explorateur et sur le Bureau ; les flèches passent au suivant, Espace ou Échap ferme
+In {} days	Dans {} jours
+Install	Installer
+Install and restart	Installer et redémarrer
+Install update	Installer la mise à jour
+Installed apps	Applications installées
+Installing. Windows asks for your permission for notifications…	Installation. Windows vous demande l'autorisation pour les notifications…
+Installing…	Installation…
+Into Word it needs Office or LibreOffice	Pour Word, Office ou LibreOffice est nécessaire
+Into another format	Vers un autre format
+Island	Îlot
+Island in the music's colour	Îlot aux couleurs de la musique
+It couldn't be put in that folder: {}	Impossible de le placer dans ce dossier : {}
+It couldn't be saved	Impossible d’enregistrer la capture
+It couldn't be started: {}	Impossible de le démarrer : {}
+It is in {}	Il se trouve dans {}
+It starts with Windows, for this account only.	Il démarre avec Windows, pour ce compte uniquement.
+It stays on your PC. Off in Settings, Tabs.	Données stockées sur ce PC. Désactivez le suivi dans Paramètres › Onglets.
+Items to keep	Éléments à conserver
+Its settings and history are gone too.	Ses paramètres et son historique ont aussi été supprimés.
+Its settings are kept for the next time.	Ses paramètres sont conservés pour la prochaine fois.
+Keep on the shelf	Garder sur l'étagère
+Keep password copies	Conserver les mots de passe copiés
+Keep pill	Garder la pilule
+Keep what you copy	Conserver ce que vous copiez
+Kept in the Tools tab	Conservé dans l'onglet Outils
+Language	Langue
+Language and region	Langue et région
+Last: {}	Dernier : {}
+Last: {} · {}	Dernier : {} · {}
+Left	Gauche
+LibreOffice couldn't convert that file	LibreOffice n'a pas pu convertir ce fichier
+LibreOffice isn't there any more	LibreOffice n'est plus installé
+LibreOffice took too long	LibreOffice a mis trop de temps
+Light	Clair
+Links	Liens
+Live captions	Sous-titres en direct
+Loading controls…	Chargement des contrôles…
+Location	Localisation
+Lock screen	Écran de verrouillage
+Look for updates	Rechercher les mises à jour
+Looking outside…	Coup d'œil dehors…
+Looking…	Recherche…
+Looking… Windows may ask for your location first	Recherche… Windows peut d'abord demander votre position
+Lower shows more of what is behind the island and the dock	Plus bas, on voit mieux ce qui est derrière l'îlot et le dock
+Lyrics and colours while something plays	Paroles et couleurs pendant la lecture
+Magnifier	Loupe
+Main screen	Écran principal
+Make it…	Convertir en…
+Make them… (one PDF for all)	Convertir en… (un seul PDF)
+Measuring…	Mesure…
+Memory	Mémoire
+Microphone	Microphone
+Microphone in use	Microphone utilisé
+Microphone is muted	Microphone coupé
+Microphone mute	Micro coupé
+Microphone on the dock	Microphone sur le dock
+Minimal	Minimaliste
+Mirror Windows notifications in the island	Reproduire les notifications Windows dans l'îlot
+Mobile hotspot	Point d'accès mobile
+Mobile hotspot isn't available on this connection	Point d'accès mobile indisponible sur cette connexion
+Mono audio	Audio mono
+More Bluetooth settings	Plus de paramètres Bluetooth
+More Wi-Fi settings	Plus de paramètres Wi-Fi
+More accessibility settings	Plus de paramètres d'accessibilité
+More apps	Plus d'applications
+More display settings	Plus de paramètres d'affichage
+More files	Plus de fichiers
+Mostly clear	Plutôt dégagé
+Mouse	Souris
+Move	Déplacer
+Multitasking	Multitâche
+Music	Musique
+Muted	Muet
+Muted apps	Applications en sourdine
+NET	RÉSEAU
+NPU	NPU
+Narrator	Narrateur
+Nature	Nature
+Nearby sharing	Partage de proximité
+Needs Office or LibreOffice (free)	Nécessite Office ou LibreOffice (gratuit)
+Needs a password: opening Windows' Wi-Fi list	Mot de passe requis : ouverture de la liste Wi-Fi de Windows
+Network and internet	Réseau et Internet
+New note	Nouvelle note
+New notifications drop down from the island	Les nouvelles notifications descendent de l'îlot
+New notifications from your apps show up here	Les nouvelles notifications de vos applications s'affichent ici
+New wallpaper every day	Nouveau fond d'écran chaque jour
+Next to the original, which is unchanged	À côté de l'original, qui reste intact
+Next: {}	Prochain : {}
+Night light	Éclairage nocturne
+Night light can't be changed on this Windows build	Impossible de modifier l'éclairage nocturne sur cette build de Windows
+No Wi-Fi adapter	Aucune carte Wi-Fi
+No lyrics for this track	Pas de paroles pour ce titre
+No matches	Aucun résultat
+No more fit	Plus de place
+No networks found	Aucun réseau trouvé
+No output device	Aucun périphérique de sortie
+No paired devices	Aucun appareil associé
+No place by that name	Aucun lieu de ce nom
+No screenshot	Échec de la capture
+No sound device	Aucun périphérique audio
+No wireless displays found	Aucun écran sans fil trouvé
+None. Use the bell-off button on a notification to mute its app.	Aucune. Utilisez le bouton cloche barrée d'une notification pour mettre son application en sourdine.
+Normal	Normal
+Not adjustable on this screen	Non réglable sur cet écran
+Not all converted	Conversion partielle
+Not available	Non disponible
+Not converted	Non converti
+Not converted: {}	Non converti : {}
+Not converted: {} and {} more	Non convertis : {} et {} autres
+Not read yet	Pas encore lu
+Not set up	Non configuré
+Not saved. Simbol can't write to its folder: {}	Non enregistré. Simbol ne peut pas écrire dans son dossier : {}
+Not saved. There is a mistake in config.toml.	Non enregistré. Il y a une erreur dans config.toml.
+Not supported on this Windows build	Non pris en charge sur cette build de Windows
+Not there now	Introuvable
+Notch	Encoche
+Notes	Notes
+Nothing came out of that file	La conversion n’a produit aucun fichier
+Nothing copied yet	Rien n'a encore été copié
+Nothing counted here yet	Aucun temps d’écran enregistré
+Nothing on this day	Rien ce jour-là
+Nothing playing	Aucune lecture
+Notification access is off	L'accès aux notifications est désactivé
+Notifications	Notifications
+Notifications aren't set up: {}. You can do it later in the Notifications tab.	Notifications non configurées : {}. Vous pourrez le faire plus tard dans l'onglet Notifications.
+Notifications couldn't be set up: {}	Impossible de configurer les notifications : {}
+Notifications in the island	Notifications dans l'îlot
+Notifications need your permission	Les notifications nécessitent votre autorisation
+Notifications: not set up yet: see the Notifications tab	Notifications : pas encore configurées, voir l'onglet Notifications
+Notifications: set up	Notifications : configurées
+Ocean	Océan
+Of the words in the island, the dock and Settings	Des textes de l'îlot, du dock et des Paramètres
+Off	Désactivé
+Off: nothing is counted. It never leaves your PC.	Désactiver cet onglet arrête le suivi du temps d’écran. Les données restent sur votre PC.
+Office couldn't be started	Impossible de démarrer Office
+Office couldn't convert that file	Office n'a pas pu convertir ce fichier
+Office took too long	Office a mis trop de temps
+On	Activé
+On GitHub, every hour; they are installed when you say so	Sur GitHub, toutes les heures ; installées quand vous le décidez
+On the island, 10 minutes before each one starts	Sur l'îlot, 10 minutes avant chaque début
+On the left, under “Settings for my calendars”, pick a calendar.	À gauche, sous « Paramètres de mes agendas », choisissez un agenda.
+One moment	Un instant
+Only icons on the buttons	Uniquement les icônes sur les boutons
+Only open apps	Ouvertes seulement
+Only read: Simbol never changes your calendar.	Lecture seule : Simbol ne modifie jamais votre calendrier.
+Only that screen's	Celles de cet écran
+Opacity	Opacité
+Open	Ouvrir
+Open Google Calendar's settings with the button below.	Ouvrez les paramètres de Google Agenda avec le bouton ci-dessous.
+Open Outlook's shared calendar settings with the button below.	Ouvrez les paramètres des calendriers partagés d'Outlook avec le bouton ci-dessous.
+Open Simbol when you sign in	Ouvrir Simbol à l'ouverture de session
+Open Todoist's integration settings with the button below.	Ouvrez les paramètres d'intégration de Todoist avec le bouton ci-dessous.
+Open after hovering	Délai avant ouverture
+Open config file	Ouvrir le fichier de configuration
+Open corners	Coins (ouvert)
+Open data folder	Ouvrir le dossier de données
+Open height	Hauteur (ouvert)
+Open width	Largeur (ouvert)
+Open {}	Ouvrir {}
+Opens Windows' search	Ouvre la recherche Windows
+Opens the Search tab from any app	Ouvre l'onglet Recherche depuis n'importe quelle application
+Over maximised windows	Sur les fenêtres agrandies
+PC screen only	Écran du PC uniquement
+Paired	Associé
+Partly cloudy	Partiellement nuageux
+Paste link	Coller le lien
+Paste on click	Coller au clic
+Pause notch	Suspendre l'encoche
+Paused	En pause
+Permission wasn't given	Autorisation refusée
+Photos	Photos
+Pick an area or a window, from any app	Choisissez une zone ou une fenêtre, depuis n'importe quelle application
+Pin to taskbar	Épingler à la barre des tâches
+Pinned items are always kept	Les éléments épinglés sont toujours conservés
+Simbol Settings	Paramètres de Simbol
+Simbol Setup	Installation de Simbol
+Simbol is removed	Simbol a été supprimé
+Simbol is running	Simbol est en cours d'exécution
+Simbol is still in use: {}	Simbol est toujours utilisé : {}
+Simbol is still running and couldn't be closed: {}	Simbol est toujours en cours d'exécution et n'a pas pu être fermé : {}
+Simbol isn't in that folder any more	Simbol n'est plus dans ce dossier
+Simbol needs Windows 11, or Windows 10 version 2004 or later.	Simbol nécessite Windows 11, ou Windows 10 version 2004 ou ultérieure.
+Simbol's controls on the island, or Windows' quick settings	Les contrôles Simbol sur l'îlot, ou les paramètres rapides de Windows
+Simbol's own dock	Le dock de Simbol
+Popup time	Durée des popups
+Popups	Popups
+Power and battery	Alimentation et batterie
+Press Enter to save	Appuyez sur Entrée pour enregistrer
+Preview files with Space	Aperçu des fichiers avec Espace
+Printers and scanners	Imprimantes et scanners
+Privacy and security	Confidentialité et sécurité
+Project	Projeter
+Project page	Page du projet
+Push the pointer against the edge to bring the dock back	Poussez le pointeur contre le bord pour faire revenir le dock
+Quick	Rapide
+Quick Controls	Contrôles rapides
+Quit	Quitter
+RAM	RAM
+Rain	Pluie
+Recent	Récents
+Recovery	Récupération
+Reminder	Rappel
+Remote Desktop	Bureau à distance
+Remove	Supprimer
+Remove Simbol	Supprimer Simbol
+Remove Simbol from this PC?	Supprimer Simbol de ce PC ?
+Removing. Windows may ask for your permission…	Suppression. Windows peut vous demander l'autorisation…
+Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Placez le pointeur sur l'îlot en haut de l'écran pour l'ouvrir. Il démarre avec Windows ; ce réglage et tous les autres sont dans ses Paramètres.
+Restart	Redémarrer
+Right	Droite
+Rose	Rose
+Same as Windows	Comme Windows
+Saved as {}	Enregistré sous {}
+Saved just now	Enregistré à l'instant
+Saved {} ago	Enregistré il y a {}
+Say Yes when Windows asks	Répondez Oui quand Windows le demande
+Screen	Écran
+Screen time	Temps d'écran
+Screens	Écrans
+Screenshot	Capture d'écran
+Screenshot key	Touche de capture
+Screenshot taken	Capture effectuée
+Search	Recherche
+Search key	Touche de recherche
+Search on the dock	Recherche sur le dock
+Search the web for “{}”	Rechercher « {} » sur le web
+Second screen only	Deuxième écran uniquement
+Secured	Sécurisé
+Set up	Configurer
+Setting up	Configuration
+Settings	Paramètres
+Settings and clipboard history live here	Les paramètres et l'historique du Presse-papiers sont stockés ici
+Settings error	Erreur de paramètres
+Shape	Forme
+Show Windows taskbar	Afficher la barre des tâches Windows
+Show Windows' taskbar	Afficher la barre des tâches Windows
+Show desktop	Afficher le Bureau
+Show hidden icons	Afficher les icônes cachées
+Show it	Afficher
+Show notch	Afficher l'encoche
+Show notifications	Afficher les notifications
+Show tray icon	Afficher l'icône de notification
+Showers	Averses
+Shown beside the time; Windows means your short date	Affichée à côté de l'heure ; Windows est votre date courte
+Shows when it's muted or in use; a click opens its settings	Visible si le micro est coupé ou utilisé. Cliquez pour ouvrir ses paramètres
+Shrink to a thin line so it never covers tabs	Se réduit à une fine ligne pour ne jamais masquer les onglets
+Side	Côté
+Sign-in options	Options de connexion
+Size	Taille
+Snow	Neige
+Solid when closed	Opaque une fois fermé
+Some files are still in use: {}	Certains fichiers sont encore utilisés : {}
+Sound	Son
+Sound devices	Périphériques audio
+Sound output	Sortie audio
+Space	Espace
+Space between an island dock and the screen edge	Espace entre un dock îlot et le bord de l'écran
+Speakers	Haut-parleurs
+Start	Démarrer
+Start settings	Paramètres de Démarrer
+Start with Windows	Lancer avec Windows
+Startup apps	Applications de démarrage
+Startup, updates and where the island shows	Démarrage, mises à jour et emplacement de l'îlot
+Sticky keys	Touches rémanentes
+Sticky keys aren't available	Touches rémanentes indisponibles
+Stopped; the rest wasn't converted	Arrêté ; le reste n'a pas été converti
+Storage	Stockage
+Sunset	Crépuscule
+Synced lyrics	Paroles synchronisées
+System properties	Propriétés système
+Tabs	Onglets
+Task Manager	Gestionnaire des tâches
+Task Manager order	Ordre du Gestionnaire des tâches
+Task Manager rows	Lignes du Gestionnaire des tâches
+Taskbar	Barre des tâches
+Taskbar settings	Paramètres de la barre des tâches
+Tasks	Tâches
+Temperature	Température
+Text	Texte
+Text size	Taille du texte
+That PDF can't be read	Ce PDF est illisible
+That calendar is here already.	Ce calendrier est déjà ajouté.
+That device can only be connected from Windows' Bluetooth settings	Cet appareil ne peut être connecté que depuis les paramètres Bluetooth de Windows
+That didn't work	Cela n'a pas fonctionné
+That file can't be read	Ce fichier est illisible
+That file has a password	Ce fichier est protégé par mot de passe
+That file has no name	Ce fichier n'a pas de nom
+That folder can't be written to	Impossible d'écrire dans ce dossier
+That isn't a calendar link: copy the link first, then press Paste link.	Ce n'est pas un lien de calendrier : copiez d'abord le lien, puis appuyez sur Coller le lien.
+That kind of file can't be converted	Ce type de fichier ne peut pas être converti
+That link gives a web page, not a calendar: copy the secret (iCal) address.	Ce lien mène à une page web, pas à un calendrier : copiez l'adresse secrète (iCal).
+That picture couldn't be written	Impossible d'écrire cette image
+That time is over	Cette heure est passée
+The dock sits in the middle of this edge	Le dock se place au milieu de ce bord
+The last ones show here	Vos captures récentes s’affichent ici
+The link didn't answer: check the internet connection, or copy it again.	Le lien ne répond pas : vérifiez la connexion Internet ou copiez-le à nouveau.
+The notch already shows the time when nothing is playing	L'encoche affiche déjà l'heure quand rien n'est en lecture
+The picture service didn't answer	Le service d'images ne répond pas
+The shelf is full	L'étagère est pleine
+The update couldn't be put in place. Nothing has changed.	Impossible d'installer la mise à jour. Rien n'a changé.
+The update is being fetched again	La mise à jour est à nouveau téléchargée
+The weather service didn't answer	Le service météo ne répond pas
+The window couldn't be opened.	Impossible d'ouvrir la fenêtre.
+Theme	Thème
+Theme, shape and size of the island	Thème, forme et taille de l'îlot
+Themes	Thèmes
+Themes without an accent of their own use it, and follow when it changes	Les thèmes sans accent propre l'utilisent et la suivent quand elle change
+Then go to another folder or app and drag them out again	Puis allez dans un autre dossier ou une autre application et faites-les glisser à nouveau
+There is no room for the pictures	Pas assez de place pour les images
+There is no room to work in	Impossible de créer le dossier temporaire
+There is no update	Aucune mise à jour
+There is no wallpaper of your own to go back to	Aucun fond d'écran personnel à restaurer
+These never pop up	Les notifications de ces applications ne surgissent pas dans l’îlot
+Thin line	Ligne fine
+Thin line thickness	Épaisseur de la ligne fine
+This file can't be made into that format	Ce fichier ne peut pas être converti dans ce format
+This file can't be read: {}	Ce fichier est illisible : {}
+This file couldn't be converted	Impossible de convertir ce fichier
+This file isn't whole ({} names)	Ce fichier est incomplet ({} noms)
+This is Simbol {}	Voici Simbol {}
+This is the newest	C'est la version la plus récente
+This needs Microsoft Office or LibreOffice	Microsoft Office ou LibreOffice est nécessaire
+Thunderstorm	Orage
+Time's up	Temps écoulé
+Timer	Minuteur
+To drag out again anywhere	Pour les faire glisser à nouveau n'importe où
+To {}  ·  {}%	Vers {}  ·  {} %
+Today	Aujourd'hui
+Today {} to {}	Aujourd'hui de {} à {}
+Today's	Du jour
+Tomorrow	Demain
+Tools	Outils
+Top	Haut
+Touchpad	Pavé tactile
+Town or city	Ville ou commune
+Troubleshoot	Résolution des problèmes
+Try again	Réessayer
+Try another word, or another tab	Essayez un autre mot ou un autre onglet
+Turn auto-hide off	Désactiver le masquage auto
+Turn auto-hide on	Activer le masquage auto
+Turn on location for desktop apps to see networks	Activez la localisation pour les applications de bureau afin de voir les réseaux
+Turn on the color filter shortcut in Settings once	Activez une fois le raccourci des filtres de couleur dans Paramètres
+Type your town to see it here	Saisissez votre ville pour l'afficher ici
+Typing	Saisie
+Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.	Sous « Publier un calendrier », choisissez un calendrier et « Peut afficher tous les détails », puis Publier.
+Under the record: the apps' icons, without their names	Sous le disque : les icônes des applis, sans leurs noms
+Unknown title	Titre inconnu
+Unpin from taskbar	Détacher de la barre des tâches
+Unread badges	Badges non lus
+Until {}	Jusqu'à {}
+Untitled window	Fenêtre sans titre
+Up to 8 calendars can be followed.	Vous pouvez suivre jusqu'à 8 calendriers.
+Update	Mettre à jour
+Update ready	Mise à jour prête
+Updated	Mis à jour
+Updates	Mises à jour
+Updates come from the Microsoft Store	Les mises à jour viennent du Microsoft Store
+Use Simbol's taskbar	Utiliser la barre des tâches de Simbol
+VPN	VPN
+Version {}	Version {}
+Violet	Violet
+Voice access	Accès vocal
+Volume	Volume
+Volume mixer	Mélangeur de volume
+Wait for this one first	Attendez d'abord la fin de celui-ci
+Wallpaper	Fond d'écran
+Wallpapers	Fonds d'écran
+Weather	Météo
+What drops down from the island	Ce qui descend de l'îlot
+What the closed island shows	Ce qu'affiche l'îlot fermé
+What you copy, kept for later	Ce que vous copiez, gardé pour plus tard
+Whatever you start shows up here	Tout ce que vous lancez apparaît ici
+When nothing is playing	Quand rien n'est en lecture
+Where Simbol goes	Dossier d'installation de Simbol
+Where things are kept, and the version	Emplacement des données et version
+Which monitor shows the island	Écran qui affiche l'îlot
+Which tabs the open island has, and their keys	Onglets de l'îlot ouvert et leurs raccourcis
+While something plays	Pendant la lecture
+Wi-Fi	Wi-Fi
+Wi-Fi is off	Wi-Fi désactivé
+Widgets	Widgets
+Windows	Windows
+Windows Security	Sécurité Windows
+Windows Update	Windows Update
+Windows accent colour	Couleur d'accentuation de Windows
+Windows asks for your permission once	Windows vous demande l'autorisation une seule fois
+Windows asks once; Simbol then restarts	Windows demande une fois ; Simbol redémarre ensuite
+Windows behind don't show through; music colours still do	Les fenêtres derrière ne transparaissent pas ; les couleurs de la musique, si
+Windows can't read that picture	Windows ne peut pas lire cette image
+Windows couldn't join {}	Windows n'a pas pu se connecter à {}
+Windows couldn't list Wi-Fi networks	Windows n'a pas pu lister les réseaux Wi-Fi
+Windows couldn't switch the display mode	Windows n'a pas pu changer le mode d'affichage
+Windows didn't allow it just now	Windows ne l'a pas autorisé pour l'instant
+Windows didn't change the mobile hotspot	Windows n'a pas modifié le point d'accès mobile
+Windows didn't take the certificate	Windows n'a pas accepté le certificat
+Windows didn't take the picture	Windows n'a pas accepté l'image
+Windows didn't turn {} on	Windows n'a pas activé {}
+Windows features	Fonctionnalités de Windows
+Windows has no support for this file's format	Windows ne prend pas en charge le format de ce fichier
+Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows n'a pas trouvé vos appareils Bluetooth. Si sa propre page Bluetooth continue aussi de chercher, Windows peut rechercher le problème.
+Windows kept {} on	Windows a laissé {} activé
+Windows notifications in the island	Notifications Windows dans l'îlot
+Windows refused the change	Windows a refusé la modification
+Windows refused the change ({})	Windows a refusé la modification ({})
+Windows tool	Outil Windows
+Windows' folder wasn't found	Le dossier de Windows est introuvable
+Windows' picture support is missing	La prise en charge des images de Windows est absente
+Windows' search isn't running, so files are left out	La recherche Windows ne fonctionne pas : les fichiers sont exclus
+With Auto-hide on	Avec le masquage auto
+With more than one screen	Avec plusieurs écrans
+Working on it…	En cours…
+Write something down…	Notez quelque chose…
+W{}	S{}
+Yesterday	Hier
+You're all caught up	Vous êtes à jour
+Your calendars	Vos calendriers
+Your info	Vos informations
+Your {} minute timer	Votre minuteur de {} minutes
+Yours	Le vôtre
+admin	admin
+min	min
+not on this PC yet	pas encore sur ce PC
+now	à l'instant
+permission wasn't given	autorisation refusée
+there is no app to update	aucune application à mettre à jour
+under 1 min	moins d'1 min
+{} PDFs	{} PDF
+{} a day	{} par jour
+{} bytes	{} octets
+{} days ago	il y a {} jours
+{} documents	{} documents
+{} events	{} événements
+{} files saved	{} fichiers enregistrés
+{} free	{} libres
+{} h	{} h
+{} h {} min	{} h {} min
+{} is out of range	{} est hors de portée
+{} is ready	{} est prêt
+{} is taken by another app. Pick other keys in Settings.	{} est utilisé par une autre application. Choisissez d'autres touches dans Paramètres.
+{} min	{} min
+{} more, scroll here	{} de plus, faites défiler ici
+{} on the shelf	{} sur l'étagère
+{} pictures	{} images
+{} presentations	{} présentations
+{} sound files	{} fichiers audio
+{} spreadsheets	{} feuilles de calcul
+{} videos	{} vidéos
+{} — {} windows	{} — {} fenêtres
+{}, feels like {}	{}, ressenti {}
+{}: open the island and click Update	{} : ouvrez l'îlot et cliquez sur Mettre à jour
+{}d	{} j
+{}h	{} h
+{}m	{} min
+Open network	Réseau ouvert
+Clear sky	Ciel dégagé
+Thin line while music plays	Ligne fine pendant la musique
+The closed island stays a thin line; hover it to see the music	L'îlot fermé reste une ligne fine ; survolez-le pour voir la musique
+Song title on the closed island	Titre du morceau sur l'île fermée
+Wider while music plays, with the title and artist beside the cover	Plus large pendant la musique, avec le titre et l'artiste à côté de la pochette
+Windows go under the dock	Les fenêtres passent sous le dock
+With Auto-hide off: maximised windows fill the screen	Masquage auto désactivé : les fenêtres agrandies occupent tout l'écran
+Line on Show desktop	Ligne sur Afficher le Bureau
+Without it, the strip lights up only under the pointer	Sans elle, la bande ne s'allume que sous le pointeur
+Volume with the wheel	Volume à la molette
+Scroll over the dock to turn the volume	Faites défiler sur le dock pour régler le volume
+End task	Fin de tâche
+Keyboard language	Langue du clavier
+Shown when you have more than one; a click switches	Visible si le clavier a plusieurs langues. Cliquez pour changer de langue
+Start button	Bouton Démarrer
+The Windows logo in your accent colour, or in Windows' blue	Le logo Windows dans votre couleur d'accentuation ou en bleu Windows
+Windows blue	Bleu Windows
+Keep room for the island	Réserver de la place pour l'îlot
+Maximised and snapped windows stop below it	Les fenêtres agrandies et ancrées s'arrêtent en dessous
+Volume per app	Volume par application
+No app is playing sound	Aucune application ne joue de son
+Length	Longueur
+Fitted to its apps, or along the whole edge like Windows' taskbar	Ajusté à ses applications, ou sur tout le bord comme la barre des tâches de Windows
+Fit	Ajusté
+Full width	Pleine largeur
+Full over maximised windows	Pleine largeur sur les fenêtres agrandies
+Network on the dock	Réseau sur le dock
+Wi-Fi or cable; a click shows how fast it is	Wi-Fi ou câble. Cliquez pour voir le débit du réseau
+Network speed always shown	Débit réseau toujours affiché
+Down and up beside the icon, every second	Réception et envoi à côté de l'icône, chaque seconde
+Sound on the dock	Son sur le dock
+Its level; a click opens the volume, the wheel over it turns it	Affiche le volume ; un clic l'ouvre, la molette dessus le règle
+Quick settings	Paramètres rapides
+Wired	Câble
+Not connected	Non connecté
+Mono	Gris
+Quick settings button	Bouton Paramètres rapides
+Never	Jamais
+Add a reminder, e.g. Meeting 15:30	Ajouter un rappel, ex. Réunion 15:30
+Volume, Wi-Fi and more in one click	Volume, Wi-Fi et plus en un clic
+Desktop PCs only	PC de bureau uniquement
+Find an app	Trouver une app
+No app matches	Aucune app ne correspond
+Apps not kept	Applications exclues
+Their copies stay out of the history	Le contenu copié depuis ces applications ne figure pas dans l’historique.
+None. Use the button on a clipboard item to skip its app.	Aucune. Pour exclure une application, utilisez le bouton de l’un de ses éléments dans le presse-papiers.
+Ready to paste; each one is saved in your Screenshots folder too	Prêtes à coller ; chacune est aussi enregistrée dans votre dossier Captures d'écran
+Without it, right-click the island for Settings and Quit	Sans elle, clic droit sur l'île pour Paramètres et Quitter
+AI apps on this PC, a website, or any program	Apps d'IA sur ce PC, un site web ou n'importe quel programme
+Add a task, e.g. Pay rent friday	Ajouter une tâche, ex. Payer le loyer 18:00
+Add your own	Ajouter les vôtres
+Apps show up here once they play something.	Les apps apparaissent ici dès qu'elles lisent quelque chose.
+Assistants	Assistants
+Automatic	Automatique
+Click one to show or hide it in the AI tab	Cliquez sur un assistant pour l’afficher ou le masquer dans l’onglet IA
+Click to add	Cliquer pour ajouter
+It is in the AI tab already.	Cet assistant figure déjà dans l’onglet IA.
+Looking for apps on this PC…	Recherche des apps sur ce PC…
+No AI apps found on this PC.	Aucune app d'IA trouvée sur ce PC.
+The AI apps on this PC are all in the AI tab.	Toutes les apps d'IA de ce PC sont déjà dans l’onglet IA.
+Nothing to do	Rien à faire
+Or copy a website's link or a program's path, then press Paste link.	Ou copiez le lien d'un site web ou le chemin d'un programme, puis appuyez sur Coller le lien.
+Other screen	Autre écran
+Player to follow	Lecteur préféré
+The AI tab is full: hide one to add another.	L’onglet IA est plein. Masquez un assistant pour en ajouter un autre.
+The clipboard has no link or program path.	Le presse-papiers ne contient ni lien ni chemin de programme.
+The one playing	Lecteur actif
+Website	Site web
+Weekday	Jour
+When several apps have music, the island shows this one	Si plusieurs applications diffusent de la musique, l’îlot affiche le lecteur choisi
+Which assistants the AI tab shows	Les assistants que montre l'onglet IA
+Pop up when Windows' banners are off	Afficher les alertes même sans bannière Windows
+Turn off an app's banners in Windows to see it only here	Désactivez les bannières de l’application dans Windows pour voir ses alertes uniquement dans l’îlot
+Support Simbol	Soutenir Simbol
+Start on the dock	Démarrer sur le dock
+Off: the Windows key still opens Start	Désactivé : la touche Windows ouvre toujours Démarrer
+Todo	Tâches
+{} done	{} terminées
+Clock while music plays	Horloge pendant la musique
+On the closed island, between the cover and the bars	Sur l'île fermée, entre la pochette et les barres
+Disconnected	Déconnecté
+When a network connects or disconnects	Quand un réseau se connecte ou se déconnecte
+Bluetooth devices disconnecting	Appareils Bluetooth qui se déconnectent
+Frequent	Fréquents
+Pinned	Épinglés
+Tray icons	Icônes de notification
+Hidden	Masqué
+Centred	Centré
+From the top	En haut
+Icons on a side dock	Icônes sur un dock latéral
+Start at the top and add below, or centred along the side	Commencer en haut et ajouter en dessous, ou centrer le long du côté
+Player doesn't report progress	Le lecteur ne transmet pas la progression
+Lyrics on closed island	Paroles sur l'îlot fermé
+Show the current line on the closed island while playing	Afficher la ligne actuelle sur l'îlot fermé pendant la lecture
+Always show clock in fullscreen	Toujours afficher l'horloge en plein écran
+Keeps the clock pill visible even when a fullscreen app is open	Garde la pilule d'horloge visible même en plein écran
+IME mode	Mode IME
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	Si un clavier chinois, japonais ou coréen écrit ses propres caractères ou en anglais
+Which one?	Lequel ?
+Backup	Sauvegarde
+Settings, notes, tasks and reminders in one file	Paramètres, notes, tâches et rappels dans un seul fichier
+Export	Exporter
+Restore	Restaurer
+Restore and restart	Restaurer et redémarrer
+Saved. Anyone who has the file can read the notes in it.	Enregistré. Toute personne qui a le fichier peut lire les notes qu’il contient.
+This replaces your settings, notes, tasks and reminders.	Cela remplace vos paramètres, notes, tâches et rappels.
+The backup couldn't be saved.	La sauvegarde n’a pas pu être enregistrée.
+This is no Simbol backup, or it is damaged.	Ce n’est pas une sauvegarde Simbol, ou elle est endommagée.
+The backup couldn't be restored. Nothing was changed.	La sauvegarde n’a pas pu être restaurée. Rien n’a été modifié.
+Do not disturb	Ne pas déranger

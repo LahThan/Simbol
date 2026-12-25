@@ -1,0 +1,774 @@
+# Simbol translations: 日本語 (Japanese) (ja)
+#
+# One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
+# Keep every {} : a number or a name goes there. You may move it within the sentence,
+# or write {0}, {1}... to put the values in another order.
+# Lines starting with # are comments. Text with no line here shows in English.
+# Don't translate Simbol, Windows, or names of other products.
++{} background	+{} バックグラウンド
++{} more	+{} 件
+0 min	0 分
+1 event	1 件の予定
+7 days	7 日間
+A note before events	予定の前に通知
+A thin strip at the end of the dock	ドックの端にある細いバー
+AI	AI
+About this PC	バージョン情報
+Accent colour	アクセントカラー
+Accessibility	アクセシビリティ
+Activation	ライセンス認証
+Add a time, like 6pm or tomorrow	6pm や tomorrow のように時刻を追加してください
+Airplane mode	機内モード
+All	すべて
+All apps	すべてのアプリ
+All day	終日
+Allow it in Windows Settings › Privacy & security › Notifications	Windows の設定 › プライバシーとセキュリティ › 通知 で許可してください
+Alt+`	Alt+`
+Alt+Space	Alt+Space
+Always	常に
+Animation speed	アニメーションの速度
+Anime	アニメ
+App	アプリ
+Appearance	外観
+Apps listed in the Task Manager tab	タスク マネージャー タブに表示するアプリの数
+Apps on each screen	各画面のアプリ
+Apps, Windows settings and your files, by name	アプリ、Windows の設定、ファイルを名前で検索
+Area	範囲
+Auto	自動
+Auto-hide	自動的に隠す
+Background	背景
+Battery opens	バッテリーのクリックで開く
+Behaviour	動作
+Black	ブラック
+Bluetooth	Bluetooth
+Bluetooth and devices	Bluetooth とデバイス
+Bluetooth devices	Bluetooth デバイス
+Bluetooth is off	Bluetooth はオフです
+Bottom	下
+Brightness	明るさ
+Built-in screen	内蔵ディスプレイ
+Click	クリック
+Ctrl+Shift+Space	Ctrl+Shift+Space
+Device Manager	デバイス マネージャー
+Disk Management	ディスクの管理
+Environment variables	環境変数
+Group Policy	グループ ポリシー
+Hover	ホバー
+Local Security Policy	ローカル セキュリティ ポリシー
+Network connections	ネットワーク接続
+Open island	アイランドを開く
+Open island key	アイランドを開くキー
+Opens or closes the island from any app	どのアプリからでもアイランドを開閉します
+Point at the closed island, or click it	閉じているアイランドにカーソルを合わせるか、クリックしてください
+Power plans	電源プラン
+Programs and Features	プログラムと機能
+Screen {}	ディスプレイ {}
+Brightness can't be changed on this screen	この画面では明るさを変更できません
+Busy	予定あり
+CPU	CPU
+Calendar	カレンダー
+Calm	ゆったり
+Camera	カメラ
+Can't be read	読み取れません
+Cancel	キャンセル
+Caps Lock	Caps Lock
+Cast	キャスト
+Change	変更
+Changing…	変更中…
+Check for updates	更新の確認
+Checking the link…	リンクを確認中…
+Choose files	ファイルを選択
+City	都市
+Clear	クリア
+Clear all	すべてクリア
+Clear all?	すべてクリア？
+Clear unpinned?	固定以外をクリア？
+Clear?	クリア？
+Clicking an item also pastes it where you were typing	項目をクリックすると、入力中の場所にも貼り付けます
+Clipboard	クリップボード
+Clipboard history	クリップボードの履歴
+Clipboard history, screenshots and wallpapers	クリップボードの履歴、スクリーンショット、壁紙
+Clipboard settings	クリップボードの設定
+Clock	時計
+Clock on the dock	ドックの時計
+Close	閉じる
+Close after leaving	離れてから閉じるまで
+Close all windows	すべてのウィンドウを閉じる
+Close window	ウィンドウを閉じる
+Closed corners	閉じたときの角
+Closed height	閉じたときの高さ
+Clock size	時計のサイズ
+Closed width	閉じたときの幅
+Closing…	閉じています…
+Cloudy	くもり
+Color filters	カラー フィルター
+Colors	色
+Colours of the island	アイランドの色
+Connect	接続
+Connected	接続済み
+Connected, secured	接続済み、セキュリティ保護あり
+Convert	変換
+Convert files	ファイルを変換
+Converted	変換しました
+Copied, and kept in the Tools tab	コピーしました。ツール タブにも保存されています
+Copy	コピー
+Copy screenshots	スクリーンショットをコピー
+Copy text, links, pictures or files and they show up here	テキスト、リンク、画像、ファイルをコピーするとここに表示されます
+Copy the ICS link, then press Paste link.	ICS リンクをコピーして、[リンクを貼り付け] を押します。
+Copy the link, then press Paste link.	リンクをコピーして、[リンクを貼り付け] を押します。
+Copy “Secret address in iCal format”, then press Paste link.	「iCal 形式の非公開 URL」をコピーして、[リンクを貼り付け] を押します。
+Couldn't be opened	開けませんでした
+Couldn't keep a copy of your own wallpaper, so nothing was changed	元の壁紙のコピーを保存できなかったため、何も変更していません
+Couldn't save the picture	画像を保存できませんでした
+Couldn't save the picture: {}	画像を保存できませんでした：{}
+Counts an app's new notifications on its icon	アプリのアイコンに新しい通知の数を表示
+Ctrl+Print Screen	Ctrl+Print Screen
+Ctrl+Shift+S	Ctrl+Shift+S
+Ctrl+Space	Ctrl+Space
+DISK	ディスク
+Daily	毎日
+Data & about	データと情報
+Data folder	データ フォルダー
+Data usage	データ使用状況
+Date and time	日付と時刻
+Date on the island's clock	アイランドの時計の日付
+Day and month	日と月
+Default apps	既定のアプリ
+Delete it?	削除しますか？
+Delete settings and history too	設定と履歴も削除する
+Disconnect	切断
+Display	ディスプレイ
+Drag all	すべてドラッグ
+Drag over an area, or click a window  ·  Enter takes everything  ·  Esc	範囲をドラッグするか、ウィンドウをクリック  ·  Enter で全体  ·  Esc
+Drive {}	ドライブ {}
+Drives	ドライブ
+Drizzle	霧雨
+Drop files here	ここにファイルをドロップ
+Drop pictures, videos or documents here	ここに画像、動画、ドキュメントをドロップ
+Duplicate	複製
+Dynamic Island and dock	Dynamic Island とドック
+Empty pill	空のピル
+End	終了
+Energy saver	省エネ機能
+Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes	Enter で開く  ·  Ctrl+Enter でフォルダーを表示  ·  Esc で閉じる
+Events from the calendars you use	使っているカレンダーの予定
+Every screen	すべての画面
+Extend	拡張
+Fetched from LRCLIB using only the song title and artist	曲名とアーティスト名だけで LRCLIB から取得
+File shelf	ファイル シェルフ
+Files	ファイル
+Find “Calendar Subscription URL” (or a project's “Project calendar feed”).	「カレンダー購読 URL」（またはプロジェクトの「プロジェクト カレンダー フィード」）を探します。
+Floating	フローティング
+Floating shape only	フローティングのみ
+Fog	霧
+Folder	フォルダー
+Folder with 1 item	フォルダー（1 個の項目）
+Folder with 10,000 items or more	フォルダー（10,000 個以上の項目）
+Folder with {} items	フォルダー（{} 個の項目）
+Follow mouse	マウスに追従
+Fonts	フォント
+For the weather in the Widgets tab	ウィジェット タブの天気用
+Force end	強制終了
+Forest	フォレスト
+Found 1 event in {} ✓	{} で 1 件の予定が見つかりました ✓
+Found {} events in {} ✓	{1} で {0} 件の予定が見つかりました ✓
+From the section you switch "Daily" on for in the Wallpapers tab	壁紙タブで「毎日」をオンにしたカテゴリから
+GPU	GPU
+Game Mode	ゲーム モード
+Games and videos get the whole screen	ゲームや動画は画面全体に表示
+Gap from edge	端からの間隔
+Gap from top	上端からの間隔
+General	全般
+Get LibreOffice	LibreOffice を入手
+Getting today's pictures…	今日の画像を取得中…
+Ghibli	ジブリ
+GitHub couldn't be asked	GitHub に問い合わせできませんでした
+Glass	ガラス
+Google Calendar, Outlook or Todoist, by their secret link	Google カレンダー、Outlook、Todoist を非公開リンクで追加
+Graphite	グラファイト
+Hang from the edge like the notch, or float above it	ノッチのように端に付けるか、端から浮かせるか
+Hanging	吊り下げ
+Hanging joins the top edge like a laptop notch	吊り下げはノート PC のノッチのように上端につながります
+Heavy rain	大雨
+Hidden (password). Click to copy it again.	非表示（パスワード）。クリックすると再度コピーします。
+Hidden on screen and encrypted for your Windows account	画面には表示せず、Windows アカウント用に暗号化します
+Hide in fullscreen	全画面表示で隠す
+Hide the dock	ドックを隠す
+Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.	オンの間は Windows のタスクバーを隠します。ドックを右クリックすると [Windows タスクバーを表示] を選べます。
+Hold it down and drag	押したままドラッグ
+How fast the dock moves	ドックが動く速さ
+How large the app icons are	アプリ アイコンの大きさ
+How long the pointer rests before it opens	開くまでポインターを置いておく時間
+How long volume, caps lock… popups stay	音量や Caps Lock などのポップアップの表示時間
+How quickly the island opens and closes	アイランドが開閉する速さ
+How thick the dock is	ドックの太さ
+How thick the line is over maximised windows	最大化ウィンドウ上での線の太さ
+Icon size	アイコンのサイズ
+Icon zoom	アイコンの拡大
+Icons grow under the pointer	ポインターの下のアイコンが大きくなります
+Images	画像
+In Explorer and on the desktop; arrow keys go on, Space or Esc closes	エクスプローラーとデスクトップで。矢印キーで次へ、Space または Esc で閉じる
+In {} days	{} 日後
+Install	インストール
+Install and restart	インストールして再起動
+Install update	更新をインストール
+Installed apps	インストールされているアプリ
+Installing. Windows asks for your permission for notifications…	インストール中です。Windows から通知の許可を求められます…
+Installing…	インストール中…
+Into Word it needs Office or LibreOffice	Word への変換には Office か LibreOffice が必要です
+Into another format	別の形式に
+Island	アイランド
+Island in the music's colour	アイランドを音楽の色に
+It couldn't be put in that folder: {}	そのフォルダーに配置できませんでした：{}
+It couldn't be saved	スクリーンショットを保存できませんでした
+It couldn't be started: {}	起動できませんでした：{}
+It is in {}	場所：{}
+It starts with Windows, for this account only.	このアカウントでのみ、Windows と一緒に起動します。
+It stays on your PC. Off in Settings, Tabs.	データはこの PC にのみ保存されます。記録は [設定] › [タブ] でオフにできます。
+Items to keep	保持する項目数
+Its settings and history are gone too.	設定と履歴も削除されました。
+Its settings are kept for the next time.	設定は次回のために残してあります。
+Keep on the shelf	シェルフに置く
+Keep password copies	コピーしたパスワードを保持
+Keep pill	ピルのまま
+Keep what you copy	コピーした内容を保持
+Kept in the Tools tab	ツール タブに保存しました
+Language	言語
+Language and region	言語と地域
+Last: {}	前回：{}
+Last: {} · {}	前回：{} · {}
+Left	左
+LibreOffice couldn't convert that file	LibreOffice でそのファイルを変換できませんでした
+LibreOffice isn't there any more	LibreOffice が見つからなくなりました
+LibreOffice took too long	LibreOffice の処理に時間がかかりすぎました
+Light	ライト
+Links	リンク
+Live captions	ライブ キャプション
+Loading controls…	コントロールを読み込み中…
+Location	位置情報
+Lock screen	ロック画面
+Look for updates	更新を自動確認
+Looking outside…	天気を取得中…
+Looking…	検索中…
+Looking… Windows may ask for your location first	検索中… 先に Windows から位置情報を求められる場合があります
+Lower shows more of what is behind the island and the dock	下げるほど、アイランドとドックの後ろがよく見えます
+Lyrics and colours while something plays	再生中の歌詞と色
+Magnifier	拡大鏡
+Main screen	メイン画面
+Make it…	変換先…
+Make them… (one PDF for all)	変換先…（PDF は 1 つにまとめます）
+Measuring…	測定中…
+Memory	メモリ
+Microphone	マイク
+Microphone in use	マイク使用中
+Microphone is muted	マイクはミュート中
+Microphone mute	マイクのミュート
+Microphone on the dock	ドックのマイク
+Minimal	ミニマル
+Mirror Windows notifications in the island	Windows の通知をアイランドにも表示
+Mobile hotspot	モバイル ホットスポット
+Mobile hotspot isn't available on this connection	この接続ではモバイル ホットスポットを使用できません
+Mono audio	モノラル オーディオ
+More Bluetooth settings	その他の Bluetooth 設定
+More Wi-Fi settings	その他の Wi-Fi 設定
+More accessibility settings	その他のアクセシビリティ設定
+More apps	その他のアプリ
+More display settings	その他のディスプレイ設定
+More files	その他のファイル
+Mostly clear	おおむね晴れ
+Mouse	マウス
+Move	移動
+Multitasking	マルチタスク
+Music	音楽
+Muted	ミュート
+Muted apps	ミュートしたアプリ
+NET	ネット
+NPU	NPU
+Narrator	ナレーター
+Nature	自然
+Nearby sharing	近距離共有
+Needs Office or LibreOffice (free)	Office または LibreOffice（無料）が必要です
+Needs a password: opening Windows' Wi-Fi list	パスワードが必要です：Windows の Wi-Fi 一覧を開きます
+Network and internet	ネットワークとインターネット
+New note	新しいメモ
+New notifications drop down from the island	新しい通知がアイランドから表示されます
+New notifications from your apps show up here	アプリからの新しい通知がここに表示されます
+New wallpaper every day	毎日新しい壁紙
+Next to the original, which is unchanged	元のファイルの隣に保存（元のファイルはそのまま）
+Next: {}	次：{}
+Night light	夜間モード
+Night light can't be changed on this Windows build	この Windows ビルドでは夜間モードを変更できません
+No Wi-Fi adapter	Wi-Fi アダプターがありません
+No lyrics for this track	この曲の歌詞はありません
+No matches	一致する項目はありません
+No more fit	いっぱいです
+No networks found	ネットワークが見つかりません
+No output device	出力デバイスがありません
+No paired devices	ペアリングされたデバイスはありません
+No place by that name	その名前の場所は見つかりません
+No screenshot	スクリーンショットの撮影に失敗
+No sound device	サウンド デバイスがありません
+No wireless displays found	ワイヤレス ディスプレイが見つかりません
+None. Use the bell-off button on a notification to mute its app.	ありません。通知のベル オフ ボタンで、そのアプリをミュートできます。
+Normal	標準
+Not adjustable on this screen	この画面では調整できません
+Not all converted	一部を変換できませんでした
+Not available	利用できません
+Not converted	変換できませんでした
+Not converted: {}	変換できませんでした：{}
+Not converted: {} and {} more	変換できませんでした：{} ほか {} 件
+Not read yet	まだ読み込まれていません
+Not set up	未設定
+Not saved. Simbol can't write to its folder: {}	保存できませんでした。Simbol のフォルダーに書き込めません: {}
+Not saved. There is a mistake in config.toml.	保存できませんでした。config.toml に誤りがあります。
+Not supported on this Windows build	この Windows ビルドではサポートされていません
+Not there now	元の場所にありません
+Notch	ノッチ
+Notes	メモ
+Nothing came out of that file	変換後のファイルが生成されませんでした
+Nothing copied yet	まだ何もコピーしていません
+Nothing counted here yet	スクリーン タイムはまだ記録されていません
+Nothing on this day	この日の予定はありません
+Nothing playing	再生していません
+Notification access is off	通知へのアクセスはオフです
+Notifications	通知
+Notifications aren't set up: {}. You can do it later in the Notifications tab.	通知は設定されていません：{}。後で通知タブから設定できます。
+Notifications couldn't be set up: {}	通知を設定できませんでした：{}
+Notifications in the island	アイランドの通知
+Notifications need your permission	通知には許可が必要です
+Notifications: not set up yet: see the Notifications tab	通知：未設定です。通知タブを確認してください
+Notifications: set up	通知：設定済み
+Ocean	オーシャン
+Of the words in the island, the dock and Settings	アイランド、ドック、設定の表示言語
+Off	オフ
+Off: nothing is counted. It never leaves your PC.	オフにするとスクリーン タイムの記録が停止します。データは PC 内にのみ保存されます。
+Office couldn't be started	Office を起動できませんでした
+Office couldn't convert that file	Office でそのファイルを変換できませんでした
+Office took too long	Office の処理に時間がかかりすぎました
+On	オン
+On GitHub, every hour; they are installed when you say so	GitHub で 1 時間ごとに確認。インストールは指示したときだけ
+On the island, 10 minutes before each one starts	各予定の 10 分前にアイランドに表示
+On the left, under “Settings for my calendars”, pick a calendar.	左側の「マイカレンダーの設定」でカレンダーを選びます。
+One moment	お待ちください
+Only icons on the buttons	ボタンにはアイコンのみ
+Only open apps	開いているアプリのみ
+Only read: Simbol never changes your calendar.	読み取りのみ：Simbol がカレンダーを変更することはありません。
+Only that screen's	その画面のアプリのみ
+Opacity	不透明度
+Open	開く
+Open Google Calendar's settings with the button below.	下のボタンで Google カレンダーの設定を開きます。
+Open Outlook's shared calendar settings with the button below.	下のボタンで Outlook の共有カレンダーの設定を開きます。
+Open Simbol when you sign in	サインイン時に Simbol を開く
+Open Todoist's integration settings with the button below.	下のボタンで Todoist の連携設定を開きます。
+Open after hovering	ホバーしてから開くまで
+Open config file	構成ファイルを開く
+Open corners	開いたときの角
+Open data folder	データ フォルダーを開く
+Open height	開いたときの高さ
+Open width	開いたときの幅
+Open {}	{} を開く
+Opens Windows' search	Windows の検索を開きます
+Opens the Search tab from any app	どのアプリからでも検索タブを開きます
+Over maximised windows	ウィンドウ最大化時
+PC screen only	PC 画面のみ
+Paired	ペアリング済み
+Partly cloudy	晴れ時々くもり
+Paste link	リンクを貼り付け
+Paste on click	クリックで貼り付け
+Pause notch	ノッチを一時停止
+Paused	一時停止中
+Permission wasn't given	許可されませんでした
+Photos	写真
+Pick an area or a window, from any app	どのアプリからでも範囲やウィンドウを選択
+Pin to taskbar	タスクバーにピン留めする
+Pinned items are always kept	ピン留めした項目は常に保持されます
+Simbol Settings	Simbol の設定
+Simbol Setup	Simbol セットアップ
+Simbol is removed	Simbol を削除しました
+Simbol is running	Simbol は実行中です
+Simbol is still in use: {}	Simbol はまだ使用中です：{}
+Simbol is still running and couldn't be closed: {}	Simbol はまだ実行中で、閉じられませんでした：{}
+Simbol isn't in that folder any more	Simbol はそのフォルダーにありません
+Simbol needs Windows 11, or Windows 10 version 2004 or later.	Simbol には Windows 11、または Windows 10 バージョン 2004 以降が必要です。
+Simbol's controls on the island, or Windows' quick settings	アイランドの Simbol コントロール、または Windows のクイック設定
+Simbol's own dock	Simbol 独自のドック
+Popup time	ポップアップの表示時間
+Popups	ポップアップ
+Power and battery	電源とバッテリー
+Press Enter to save	Enter で保存
+Preview files with Space	Space でファイルをプレビュー
+Printers and scanners	プリンターとスキャナー
+Privacy and security	プライバシーとセキュリティ
+Project	投影
+Project page	プロジェクト ページ
+Push the pointer against the edge to bring the dock back	ポインターを端に押し当てるとドックが戻ります
+Quick	速い
+Quick Controls	クイック コントロール
+Quit	終了
+RAM	RAM
+Rain	雨
+Recent	最近
+Recovery	回復
+Reminder	リマインダー
+Remote Desktop	リモート デスクトップ
+Remove	削除
+Remove Simbol	Simbol を削除
+Remove Simbol from this PC?	この PC から Simbol を削除しますか？
+Removing. Windows may ask for your permission…	削除しています。Windows から許可を求められる場合があります…
+Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	画面上部のアイランドにポインターを置くと開きます。Windows と一緒に起動します。これを含むすべての項目は設定にあります。
+Restart	再起動
+Right	右
+Rose	ローズ
+Same as Windows	Windows と同じ
+Saved as {}	{} として保存しました
+Saved just now	たった今保存しました
+Saved {} ago	{}前に保存しました
+Say Yes when Windows asks	Windows から確認されたら [はい] を選んでください
+Screen	画面
+Screen time	スクリーン タイム
+Screens	複数の画面
+Screenshot	スクリーンショット
+Screenshot key	スクリーンショットのキー
+Screenshot taken	スクリーンショットを撮りました
+Search	検索
+Search key	検索のキー
+Search on the dock	ドックの検索
+Search the web for “{}”	「{}」を Web で検索
+Second screen only	セカンド スクリーンのみ
+Secured	セキュリティ保護あり
+Set up	設定する
+Setting up	設定中
+Settings	設定
+Settings and clipboard history live here	設定とクリップボードの履歴がここに保存されます
+Settings error	設定エラー
+Shape	形状
+Show Windows taskbar	Windows タスクバーを表示
+Show Windows' taskbar	Windows のタスクバーを表示
+Show desktop	デスクトップの表示
+Show hidden icons	隠れているインジケーターを表示
+Show it	ファイルを表示
+Show notch	ノッチを表示
+Show notifications	通知を表示
+Show tray icon	トレイアイコンを表示
+Showers	にわか雨
+Shown beside the time; Windows means your short date	時刻の横に表示。Windows は短い日付の形式です
+Shows when it's muted or in use; a click opens its settings	マイクのミュート中や使用中に表示し、クリックでマイクの設定を開きます
+Shrink to a thin line so it never covers tabs	細い線に縮めて、タブを隠さないようにします
+Side	位置
+Sign-in options	サインイン オプション
+Size	サイズ
+Snow	雪
+Solid when closed	閉じたときは不透明
+Some files are still in use: {}	一部のファイルはまだ使用中です：{}
+Sound	サウンド
+Sound devices	サウンド デバイス
+Sound output	サウンド出力
+Space	宇宙
+Space between an island dock and the screen edge	アイランド型ドックと画面端の間隔
+Speakers	スピーカー
+Start	スタート
+Start settings	スタートの設定
+Start with Windows	Windows と一緒に起動
+Startup apps	スタートアップ アプリ
+Startup, updates and where the island shows	起動、更新、アイランドの表示場所
+Sticky keys	固定キー
+Sticky keys aren't available	固定キーは利用できません
+Stopped; the rest wasn't converted	停止しました。残りは変換されていません
+Storage	ストレージ
+Sunset	サンセット
+Synced lyrics	同期歌詞
+System properties	システムのプロパティ
+Tabs	タブ
+Task Manager	タスク マネージャー
+Task Manager order	タスク マネージャーの並び順
+Task Manager rows	タスク マネージャーの行数
+Taskbar	タスクバー
+Taskbar settings	タスクバーの設定
+Tasks	タスク
+Temperature	温度
+Text	テキスト
+Text size	テキストのサイズ
+That PDF can't be read	その PDF を読み取れません
+That calendar is here already.	そのカレンダーは追加済みです。
+That device can only be connected from Windows' Bluetooth settings	そのデバイスは Windows の Bluetooth 設定からのみ接続できます
+That didn't work	うまくいきませんでした
+That file can't be read	そのファイルを読み取れません
+That file has a password	そのファイルにはパスワードがかかっています
+That file has no name	そのファイルには名前がありません
+That folder can't be written to	そのフォルダーに書き込めません
+That isn't a calendar link: copy the link first, then press Paste link.	カレンダーのリンクではありません。先にリンクをコピーしてから [リンクを貼り付け] を押してください。
+That kind of file can't be converted	その種類のファイルは変換できません
+That link gives a web page, not a calendar: copy the secret (iCal) address.	そのリンクはカレンダーではなく Web ページです。非公開（iCal）アドレスをコピーしてください。
+That picture couldn't be written	その画像を書き込めませんでした
+That time is over	その時刻は過ぎています
+The dock sits in the middle of this edge	ドックはこの端の中央に配置されます
+The last ones show here	最近のスクリーンショットがここに表示されます
+The link didn't answer: check the internet connection, or copy it again.	リンクから応答がありません。インターネット接続を確認するか、もう一度コピーしてください。
+The notch already shows the time when nothing is playing	何も再生していないときは、ノッチに時刻が表示されます
+The picture service didn't answer	画像サービスから応答がありません
+The shelf is full	シェルフがいっぱいです
+The update couldn't be put in place. Nothing has changed.	更新を適用できませんでした。何も変更されていません。
+The update is being fetched again	更新を再取得しています
+The weather service didn't answer	天気サービスから応答がありません
+The window couldn't be opened.	ウィンドウを開けませんでした。
+Theme	テーマ
+Theme, shape and size of the island	アイランドのテーマ、形状、サイズ
+Themes	テーマ
+Themes without an accent of their own use it, and follow when it changes	独自のアクセントを持たないテーマはこの色を使い、変更にも追従します
+Then go to another folder or app and drag them out again	その後、別のフォルダーやアプリにドラッグして取り出します
+There is no room for the pictures	画像を保存する空き容量がありません
+There is no room to work in	一時フォルダーを作成できませんでした
+There is no update	更新はありません
+There is no wallpaper of your own to go back to	戻せる元の壁紙がありません
+These never pop up	これらのアプリの通知はアイランドにポップアップしません
+Thin line	細い線
+Thin line thickness	細い線の太さ
+This file can't be made into that format	このファイルはその形式に変換できません
+This file can't be read: {}	このファイルを読み取れません：{}
+This file couldn't be converted	このファイルを変換できませんでした
+This file isn't whole ({} names)	このファイルは不完全です（名前 {} 個）
+This is Simbol {}	Simbol {} です
+This is the newest	最新バージョンです
+This needs Microsoft Office or LibreOffice	Microsoft Office または LibreOffice が必要です
+Thunderstorm	雷雨
+Time's up	時間です
+Timer	タイマー
+To drag out again anywhere	どこにでもドラッグして取り出せます
+To {}  ·  {}%	{} に変換  ·  {}%
+Today	今日
+Today {} to {}	今日 {}～{}
+Today's	今日の
+Tomorrow	明日
+Tools	ツール
+Top	上
+Touchpad	タッチパッド
+Town or city	市区町村
+Troubleshoot	トラブルシューティング
+Try again	再試行
+Try another word, or another tab	別の言葉か、別のタブで試してください
+Turn auto-hide off	自動的に隠すをオフ
+Turn auto-hide on	自動的に隠すをオン
+Turn on location for desktop apps to see networks	ネットワークを表示するには、デスクトップ アプリの位置情報をオンにしてください
+Turn on the color filter shortcut in Settings once	設定でカラー フィルターのショートカットを一度オンにしてください
+Type your town to see it here	市区町村を入力するとここに表示されます
+Typing	入力
+Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.	「予定表を公開する」で予定表と「すべての詳細を閲覧可能」を選び、[公開] を押します。
+Under the record: the apps' icons, without their names	レコードの下：アプリのアイコンだけ、名前なし
+Unknown title	不明なタイトル
+Unpin from taskbar	タスクバーからピン留めを外す
+Unread badges	未読バッジ
+Until {}	{} まで
+Untitled window	無題のウィンドウ
+Up to 8 calendars can be followed.	フォローできるカレンダーは最大 8 個です。
+Update	更新
+Update ready	更新の準備ができました
+Updated	更新しました
+Updates	更新
+Updates come from the Microsoft Store	更新は Microsoft Store から配信されます
+Use Simbol's taskbar	Simbol のタスクバーを使う
+VPN	VPN
+Version {}	バージョン {}
+Violet	バイオレット
+Voice access	音声アクセス
+Volume	音量
+Volume mixer	音量ミキサー
+Wait for this one first	この処理が終わるまでお待ちください
+Wallpaper	壁紙
+Wallpapers	壁紙
+Weather	天気
+What drops down from the island	アイランドから表示するもの
+What the closed island shows	閉じたアイランドに表示するもの
+What you copy, kept for later	コピーした内容を後で使えるよう保持
+Whatever you start shows up here	起動したものがここに表示されます
+When nothing is playing	何も再生していないとき
+Where Simbol goes	Simbol のインストール先
+Where things are kept, and the version	データの保存場所とバージョン
+Which monitor shows the island	アイランドを表示するモニター
+Which tabs the open island has, and their keys	開いたアイランドのタブとそのキー
+While something plays	再生中
+Wi-Fi	Wi-Fi
+Wi-Fi is off	Wi-Fi はオフです
+Widgets	ウィジェット
+Windows	Windows
+Windows Security	Windows セキュリティ
+Windows Update	Windows Update
+Windows accent colour	Windows のアクセントカラー
+Windows asks for your permission once	Windows から一度だけ許可を求められます
+Windows asks once; Simbol then restarts	Windows で一度確認された後、Simbol が再起動します
+Windows behind don't show through; music colours still do	背後のウィンドウは透けません。音楽の色は表示されます
+Windows can't read that picture	Windows でその画像を読み取れません
+Windows couldn't join {}	Windows は {} に接続できませんでした
+Windows couldn't list Wi-Fi networks	Windows で Wi-Fi ネットワークを一覧表示できませんでした
+Windows couldn't switch the display mode	Windows で表示モードを切り替えられませんでした
+Windows didn't allow it just now	今は Windows に許可されませんでした
+Windows didn't change the mobile hotspot	Windows でモバイル ホットスポットを変更できませんでした
+Windows didn't take the certificate	Windows に証明書が受け入れられませんでした
+Windows didn't take the picture	Windows に画像が受け入れられませんでした
+Windows didn't turn {} on	Windows で {} をオンにできませんでした
+Windows features	Windows の機能
+Windows has no support for this file's format	Windows はこのファイル形式をサポートしていません
+Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows で Bluetooth デバイスが見つかりません。Windows の Bluetooth ページでも検索が続く場合は、Windows で問題を調べることができます。
+Windows kept {} on	Windows で {} がオンのままです
+Windows notifications in the island	アイランドに Windows の通知
+Windows refused the change	Windows に変更を拒否されました
+Windows refused the change ({})	Windows に変更を拒否されました（{}）
+Windows tool	Windows ツール
+Windows' folder wasn't found	Windows フォルダーが見つかりません
+Windows' picture support is missing	Windows の画像サポートがありません
+Windows' search isn't running, so files are left out	Windows Search が実行されていないため、ファイルは含まれません
+With Auto-hide on	自動的に隠すがオンのとき
+With more than one screen	複数の画面があるとき
+Working on it…	処理中…
+Write something down…	何か書き留めましょう…
+W{}	第 {} 週
+Yesterday	昨日
+You're all caught up	すべて確認済みです
+Your calendars	カレンダー
+Your info	ユーザーの情報
+Your {} minute timer	{} 分のタイマー
+Yours	自分の
+admin	管理者
+min	分
+not on this PC yet	この PC にはまだありません
+now	今
+permission wasn't given	許可されませんでした
+there is no app to update	更新するアプリがありません
+under 1 min	1 分未満
+{} PDFs	{} 個の PDF
+{} a day	1 日 {}
+{} bytes	{} バイト
+{} days ago	{} 日前
+{} documents	{} 個のドキュメント
+{} events	{} 件の予定
+{} files saved	{} 個のファイルを保存しました
+{} free	空き {}
+{} h	{} 時間
+{} h {} min	{} 時間 {} 分
+{} is out of range	{} は範囲外です
+{} is ready	{} の準備ができました
+{} is taken by another app. Pick other keys in Settings.	{} は別のアプリで使われています。[設定] で別のキーを選んでください。
+{} min	{} 分
+{} more, scroll here	あと {} 件、ここでスクロール
+{} on the shelf	シェルフに {} 件
+{} pictures	{} 枚の画像
+{} presentations	{} 個のプレゼンテーション
+{} sound files	{} 個のサウンド ファイル
+{} spreadsheets	{} 個のスプレッドシート
+{} videos	{} 本の動画
+{} — {} windows	{} — {} 個のウィンドウ
+{}, feels like {}	{}、体感 {}
+{}: open the island and click Update	{}：アイランドを開いて [更新] をクリック
+{}d	{}日
+{}h	{}時間
+{}m	{}分
+Open network	オープン ネットワーク
+Clear sky	快晴
+Thin line while music plays	音楽再生中も細い線
+The closed island stays a thin line; hover it to see the music	閉じたアイランドは細い線のままです。ポインターを合わせると音楽が表示されます
+Song title on the closed island	閉じたアイランドに曲名を表示
+Wider while music plays, with the title and artist beside the cover	音楽の再生中は幅を広げ、ジャケットの横に曲名とアーティストを表示
+Windows go under the dock	ウィンドウをドックの下まで広げる
+With Auto-hide off: maximised windows fill the screen	自動的に隠すがオフのとき: 最大化したウィンドウが画面全体に広がります
+Line on Show desktop	デスクトップの表示の線
+Without it, the strip lights up only under the pointer	オフにすると、ポインターを合わせたときだけ光ります
+Volume with the wheel	ホイールで音量調節
+Scroll over the dock to turn the volume	ドックの上でスクロールして音量を変えます
+End task	タスクの終了
+Keyboard language	キーボードの言語
+Shown when you have more than one; a click switches	キーボードの言語が複数あるときに表示し、クリックで言語を切り替えます
+Start button	スタート ボタン
+The Windows logo in your accent colour, or in Windows' blue	Windows ロゴをアクセントカラーまたは Windows の青で表示
+Windows blue	Windows の青
+Keep room for the island	アイランド用のスペースを確保
+Maximised and snapped windows stop below it	最大化やスナップしたウィンドウはその下に収まります
+Volume per app	アプリごとの音量
+No app is playing sound	音を再生しているアプリはありません
+Length	長さ
+Fitted to its apps, or along the whole edge like Windows' taskbar	アプリに合わせるか、Windows のタスクバーのように端全体に広げます
+Fit	合わせる
+Full width	全幅
+Full over maximised windows	最大化ウィンドウ上で全幅
+Network on the dock	ドックにネットワーク
+Wi-Fi or cable; a click shows how fast it is	Wi-Fi または有線の接続を表示し、クリックで通信速度を表示します
+Network speed always shown	ネットワーク速度を常に表示
+Down and up beside the icon, every second	アイコンの横に下りと上りを毎秒表示
+Sound on the dock	ドックのサウンド
+Its level; a click opens the volume, the wheel over it turns it	音量を表示。クリックで音量を開き、上でホイールを回すと変わります
+Quick settings	クイック設定
+Wired	有線
+Not connected	接続されていません
+Mono	モノクロ
+Quick settings button	クイック設定ボタン
+Never	表示しない
+Add a reminder, e.g. Meeting 15:30	リマインダーを追加 (例: 会議 15:30)
+Volume, Wi-Fi and more in one click	音量、Wi-Fi などをワンクリックで
+Desktop PCs only	デスクトップ PC のみ
+Find an app	アプリを検索
+No app matches	一致するアプリはありません
+Apps not kept	除外するアプリ
+Their copies stay out of the history	これらのアプリからコピーした内容は履歴に残りません。
+None. Use the button on a clipboard item to skip its app.	なし。クリップボードの項目にあるボタンで、コピー元のアプリを除外できます。
+Ready to paste; each one is saved in your Screenshots folder too	すぐに貼り付け可能。スクリーンショット フォルダーにも保存されます
+Without it, right-click the island for Settings and Quit	オフのときは、アイランドを右クリックして設定と終了
+AI apps on this PC, a website, or any program	この PC の AI アプリ、Web サイト、または任意のプログラム
+Add a task, e.g. Pay rent friday	タスクを追加 (例: 家賃を払う 18:00)
+Add your own	自分で追加
+Apps show up here once they play something.	何かを再生するとアプリがここに表示されます。
+Assistants	アシスタント
+Automatic	自動
+Click one to show or hide it in the AI tab	アシスタントをクリックすると AI タブでの表示と非表示が切り替わります
+Click to add	クリックして追加
+It is in the AI tab already.	このアシスタントはすでに AI タブにあります。
+Looking for apps on this PC…	この PC のアプリを探しています…
+No AI apps found on this PC.	この PC に AI アプリは見つかりませんでした。
+The AI apps on this PC are all in the AI tab.	この PC の AI アプリはすべて AI タブに追加済みです。
+Nothing to do	やることはありません
+Or copy a website's link or a program's path, then press Paste link.	または Web サイトのリンクかプログラムのパスをコピーして「リンクを貼り付け」を押してください。
+Other screen	別の画面
+Player to follow	優先するプレーヤー
+The AI tab is full: hide one to add another.	AI タブがいっぱいです。追加するには、別のアシスタントを非表示にしてください。
+The clipboard has no link or program path.	クリップボードにリンクやプログラムのパスがありません。
+The one playing	再生中のアプリ
+Website	Web サイト
+Weekday	曜日
+When several apps have music, the island shows this one	複数のアプリで音楽を再生しているときに、アイランドに表示するプレーヤーを選びます
+Which assistants the AI tab shows	AI タブに表示するアシスタント
+Pop up when Windows' banners are off	Windows の通知バナーがオフでもポップアップを表示
+Turn off an app's banners in Windows to see it only here	通知をアイランドだけに表示するには、Windows でそのアプリの通知バナーをオフにします
+Support Simbol	Simbol を支援
+Start on the dock	ドックにスタート
+Off: the Windows key still opens Start	オフ: Windows キーでスタートは引き続き開きます
+Todo	ToDo
+{} done	完了 {} 件
+Clock while music plays	音楽再生中も時計を表示
+On the closed island, between the cover and the bars	閉じたアイランドのジャケットとバーの間に表示
+Disconnected	切断されました
+When a network connects or disconnects	ネットワークの接続時と切断時
+Bluetooth devices disconnecting	Bluetooth デバイスの切断
+Frequent	よく使う
+Pinned	ピン留め済み
+Tray icons	トレイアイコン
+Hidden	非表示
+Centred	中央
+From the top	上から
+Icons on a side dock	サイドのDockのアイコン
+Start at the top and add below, or centred along the side	上から並べて下に追加、またはサイドに沿って中央に配置
+Player doesn't report progress	プレーヤーが再生位置を報告していません
+Lyrics on closed island	閉じたアイランドに歌詞を表示
+Show the current line on the closed island while playing	再生中に現在の行を閉じたアイランドに表示します
+Always show clock in fullscreen	全画面でも時計を常に表示
+Keeps the clock pill visible even when a fullscreen app is open	全画面アプリ使用中も時計ピルを表示したままにします
+IME mode	IME モード
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	中国語、日本語、韓国語のキーボードが母語の文字と英字のどちらを入力するか
+Which one?	どの場所ですか？
+Backup	バックアップ
+Settings, notes, tasks and reminders in one file	設定、メモ、タスク、リマインダーを 1 つのファイルに
+Export	エクスポート
+Restore	復元
+Restore and restart	復元して再起動
+Saved. Anyone who has the file can read the notes in it.	保存しました。このファイルを持っている人は中のメモを読めます。
+This replaces your settings, notes, tasks and reminders.	現在の設定、メモ、タスク、リマインダーが置き換えられます。
+The backup couldn't be saved.	バックアップを保存できませんでした。
+This is no Simbol backup, or it is damaged.	Simbol のバックアップではないか、壊れています。
+The backup couldn't be restored. Nothing was changed.	バックアップを復元できませんでした。何も変更されていません。
+Do not disturb	応答不可

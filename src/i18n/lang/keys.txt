@@ -1,0 +1,767 @@
++{} background
++{} more
+0 min
+1 event
+7 days
+A note before events
+A thin strip at the end of the dock
+AI
+AI apps on this PC, a website, or any program
+About this PC
+Accent colour
+Accessibility
+Activation
+Add a reminder, e.g. Meeting 15:30
+Add a task, e.g. Pay rent friday
+Add a time, like 6pm or tomorrow
+Add your own
+Airplane mode
+All
+All apps
+All day
+Allow it in Windows Settings › Privacy & security › Notifications
+Alt+Space
+Alt+`
+Always
+Always show clock in fullscreen
+Animation speed
+Anime
+App
+Appearance
+Apps listed in the Task Manager tab
+Apps not kept
+Apps on each screen
+Apps show up here once they play something.
+Apps, Windows settings and your files, by name
+Area
+Assistants
+Auto
+Auto-hide
+Automatic
+Background
+Backup
+Battery opens
+Behaviour
+Black
+Bluetooth
+Bluetooth and devices
+Bluetooth devices
+Bluetooth devices disconnecting
+Bluetooth is off
+Bottom
+Brightness
+Brightness can't be changed on this screen
+Built-in screen
+Busy
+CPU
+Calendar
+Calm
+Camera
+Can't be read
+Cancel
+Caps Lock
+Cast
+Centred
+Change
+Changing…
+Check for updates
+Checking the link…
+Choose files
+City
+Clear
+Clear all
+Clear all?
+Clear sky
+Clear unpinned?
+Clear?
+Click
+Click one to show or hide it in the AI tab
+Click to add
+Clicking an item also pastes it where you were typing
+Clipboard
+Clipboard history
+Clipboard history, screenshots and wallpapers
+Clipboard settings
+Clock
+Clock on the dock
+Clock size
+Clock while music plays
+Close
+Close after leaving
+Close all windows
+Close window
+Closed corners
+Closed height
+Closed width
+Closing…
+Cloudy
+Color filters
+Colors
+Colours of the island
+Connect
+Connected
+Connected, secured
+Convert
+Convert files
+Converted
+Copied, and kept in the Tools tab
+Copy
+Copy screenshots
+Copy text, links, pictures or files and they show up here
+Copy the ICS link, then press Paste link.
+Copy the link, then press Paste link.
+Copy “Secret address in iCal format”, then press Paste link.
+Couldn't be opened
+Couldn't keep a copy of your own wallpaper, so nothing was changed
+Couldn't save the picture
+Couldn't save the picture: {}
+Counts an app's new notifications on its icon
+Ctrl+Print Screen
+Ctrl+Shift+S
+Ctrl+Shift+Space
+Ctrl+Space
+DISK
+Daily
+Data & about
+Data folder
+Data usage
+Date and time
+Date on the island's clock
+Day and month
+Default apps
+Delete it?
+Delete settings and history too
+Desktop PCs only
+Device Manager
+Disconnect
+Disconnected
+Disk Management
+Display
+Do not disturb
+Down and up beside the icon, every second
+Drag all
+Drag over an area, or click a window  ·  Enter takes everything  ·  Esc
+Drive {}
+Drives
+Drizzle
+Drop files here
+Drop pictures, videos or documents here
+Duplicate
+Dynamic Island and dock
+Empty pill
+End
+End task
+Energy saver
+Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes
+Environment variables
+Events from the calendars you use
+Every screen
+Export
+Extend
+Fetched from LRCLIB using only the song title and artist
+File shelf
+Files
+Find an app
+Find “Calendar Subscription URL” (or a project's “Project calendar feed”).
+Fit
+Fitted to its apps, or along the whole edge like Windows' taskbar
+Floating
+Floating shape only
+Fog
+Folder
+Folder with 1 item
+Folder with 10,000 items or more
+Folder with {} items
+Follow mouse
+Fonts
+For the weather in the Widgets tab
+Force end
+Forest
+Found 1 event in {} ✓
+Found {} events in {} ✓
+Frequent
+From the section you switch "Daily" on for in the Wallpapers tab
+From the top
+Full over maximised windows
+Full width
+GPU
+Game Mode
+Games and videos get the whole screen
+Gap from edge
+Gap from top
+General
+Get LibreOffice
+Getting today's pictures…
+Ghibli
+GitHub couldn't be asked
+Glass
+Google Calendar, Outlook or Todoist, by their secret link
+Graphite
+Group Policy
+Hang from the edge like the notch, or float above it
+Hanging
+Hanging joins the top edge like a laptop notch
+Heavy rain
+Hidden
+Hidden (password). Click to copy it again.
+Hidden on screen and encrypted for your Windows account
+Hide in fullscreen
+Hide the dock
+Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.
+Hold it down and drag
+Hover
+How fast the dock moves
+How large the app icons are
+How long the pointer rests before it opens
+How long volume, caps lock… popups stay
+How quickly the island opens and closes
+How thick the dock is
+How thick the line is over maximised windows
+IME mode
+Icon size
+Icon zoom
+Icons grow under the pointer
+Icons on a side dock
+Images
+In Explorer and on the desktop; arrow keys go on, Space or Esc closes
+In {} days
+Install
+Install and restart
+Install update
+Installed apps
+Installing. Windows asks for your permission for notifications…
+Installing…
+Into Word it needs Office or LibreOffice
+Into another format
+Island
+Island in the music's colour
+It couldn't be put in that folder: {}
+It couldn't be saved
+It couldn't be started: {}
+It is in the AI tab already.
+It is in {}
+It starts with Windows, for this account only.
+It stays on your PC. Off in Settings, Tabs.
+Items to keep
+Its level; a click opens the volume, the wheel over it turns it
+Its settings and history are gone too.
+Its settings are kept for the next time.
+Keep on the shelf
+Keep password copies
+Keep pill
+Keep room for the island
+Keep what you copy
+Keeps the clock pill visible even when a fullscreen app is open
+Kept in the Tools tab
+Keyboard language
+Language
+Language and region
+Last: {}
+Last: {} · {}
+Left
+Length
+LibreOffice couldn't convert that file
+LibreOffice isn't there any more
+LibreOffice took too long
+Light
+Line on Show desktop
+Links
+Live captions
+Loading controls…
+Local Security Policy
+Location
+Lock screen
+Look for updates
+Looking for apps on this PC…
+Looking outside…
+Looking…
+Looking… Windows may ask for your location first
+Lower shows more of what is behind the island and the dock
+Lyrics and colours while something plays
+Lyrics on closed island
+Magnifier
+Main screen
+Make it…
+Make them… (one PDF for all)
+Maximised and snapped windows stop below it
+Measuring…
+Memory
+Microphone
+Microphone in use
+Microphone is muted
+Microphone mute
+Microphone on the dock
+Minimal
+Mirror Windows notifications in the island
+Mobile hotspot
+Mobile hotspot isn't available on this connection
+Mono
+Mono audio
+More Bluetooth settings
+More Wi-Fi settings
+More accessibility settings
+More apps
+More display settings
+More files
+Mostly clear
+Mouse
+Move
+Multitasking
+Music
+Muted
+Muted apps
+NET
+NPU
+Narrator
+Nature
+Nearby sharing
+Needs Office or LibreOffice (free)
+Needs a password: opening Windows' Wi-Fi list
+Network and internet
+Network connections
+Network on the dock
+Network speed always shown
+Never
+New note
+New notifications drop down from the island
+New notifications from your apps show up here
+New wallpaper every day
+Next to the original, which is unchanged
+Next: {}
+Night light
+Night light can't be changed on this Windows build
+No AI apps found on this PC.
+No Wi-Fi adapter
+No app is playing sound
+No app matches
+No lyrics for this track
+No matches
+No more fit
+No networks found
+No output device
+No paired devices
+No place by that name
+No screenshot
+No sound device
+No wireless displays found
+None. Use the bell-off button on a notification to mute its app.
+None. Use the button on a clipboard item to skip its app.
+Normal
+Not adjustable on this screen
+Not all converted
+Not available
+Not connected
+Not converted
+Not converted: {}
+Not converted: {} and {} more
+Not read yet
+Not saved. Simbol can't write to its folder: {}
+Not saved. There is a mistake in config.toml.
+Not set up
+Not supported on this Windows build
+Not there now
+Notch
+Notes
+Nothing came out of that file
+Nothing copied yet
+Nothing counted here yet
+Nothing on this day
+Nothing playing
+Nothing to do
+Notification access is off
+Notifications
+Notifications aren't set up: {}. You can do it later in the Notifications tab.
+Notifications couldn't be set up: {}
+Notifications in the island
+Notifications need your permission
+Notifications: not set up yet: see the Notifications tab
+Notifications: set up
+Ocean
+Of the words in the island, the dock and Settings
+Off
+Off: nothing is counted. It never leaves your PC.
+Off: the Windows key still opens Start
+Office couldn't be started
+Office couldn't convert that file
+Office took too long
+On
+On GitHub, every hour; they are installed when you say so
+On the closed island, between the cover and the bars
+On the island, 10 minutes before each one starts
+On the left, under “Settings for my calendars”, pick a calendar.
+One moment
+Only icons on the buttons
+Only open apps
+Only read: Simbol never changes your calendar.
+Only that screen's
+Opacity
+Open
+Open Google Calendar's settings with the button below.
+Open Outlook's shared calendar settings with the button below.
+Open Simbol when you sign in
+Open Todoist's integration settings with the button below.
+Open after hovering
+Open config file
+Open corners
+Open data folder
+Open height
+Open island
+Open island key
+Open network
+Open width
+Open {}
+Opens Windows' search
+Opens or closes the island from any app
+Opens the Search tab from any app
+Or copy a website's link or a program's path, then press Paste link.
+Other screen
+Over maximised windows
+PC screen only
+Paired
+Partly cloudy
+Paste link
+Paste on click
+Pause notch
+Paused
+Permission wasn't given
+Photos
+Pick an area or a window, from any app
+Pin to taskbar
+Pinned
+Pinned items are always kept
+Simbol Settings
+Simbol Setup
+Simbol is removed
+Simbol is running
+Simbol is still in use: {}
+Simbol is still running and couldn't be closed: {}
+Simbol isn't in that folder any more
+Simbol needs Windows 11, or Windows 10 version 2004 or later.
+Simbol's controls on the island, or Windows' quick settings
+Simbol's own dock
+Player doesn't report progress
+Player to follow
+Point at the closed island, or click it
+Pop up when Windows' banners are off
+Popup time
+Popups
+Power and battery
+Power plans
+Press Enter to save
+Preview files with Space
+Printers and scanners
+Privacy and security
+Programs and Features
+Project
+Project page
+Push the pointer against the edge to bring the dock back
+Quick
+Quick Controls
+Quick settings
+Quick settings button
+Quit
+RAM
+Rain
+Ready to paste; each one is saved in your Screenshots folder too
+Recent
+Recovery
+Reminder
+Remote Desktop
+Remove
+Remove Simbol
+Remove Simbol from this PC?
+Removing. Windows may ask for your permission…
+Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.
+Restart
+Restore
+Restore and restart
+Right
+Rose
+Same as Windows
+Saved as {}
+Saved just now
+Saved {} ago
+Saved. Anyone who has the file can read the notes in it.
+Say Yes when Windows asks
+Screen
+Screen time
+Screen {}
+Screens
+Screenshot
+Screenshot key
+Screenshot taken
+Scroll over the dock to turn the volume
+Search
+Search key
+Search on the dock
+Search the web for “{}”
+Second screen only
+Secured
+Set up
+Setting up
+Settings
+Settings and clipboard history live here
+Settings error
+Settings, notes, tasks and reminders in one file
+Shape
+Show Windows taskbar
+Show Windows' taskbar
+Show desktop
+Show hidden icons
+Show it
+Show notch
+Show notifications
+Show the current line on the closed island while playing
+Show tray icon
+Showers
+Shown beside the time; Windows means your short date
+Shown when you have more than one; a click switches
+Shows when it's muted or in use; a click opens its settings
+Shrink to a thin line so it never covers tabs
+Side
+Sign-in options
+Size
+Snow
+Solid when closed
+Some files are still in use: {}
+Song title on the closed island
+Sound
+Sound devices
+Sound on the dock
+Sound output
+Space
+Space between an island dock and the screen edge
+Speakers
+Start
+Start at the top and add below, or centred along the side
+Start button
+Start on the dock
+Start settings
+Start with Windows
+Startup apps
+Startup, updates and where the island shows
+Sticky keys
+Sticky keys aren't available
+Stopped; the rest wasn't converted
+Storage
+Sunset
+Support Simbol
+Synced lyrics
+System properties
+Tabs
+Task Manager
+Task Manager order
+Task Manager rows
+Taskbar
+Taskbar settings
+Tasks
+Temperature
+Text
+Text size
+That PDF can't be read
+That calendar is here already.
+That device can only be connected from Windows' Bluetooth settings
+That didn't work
+That file can't be read
+That file has a password
+That file has no name
+That folder can't be written to
+That isn't a calendar link: copy the link first, then press Paste link.
+That kind of file can't be converted
+That link gives a web page, not a calendar: copy the secret (iCal) address.
+That picture couldn't be written
+That time is over
+The AI apps on this PC are all in the AI tab.
+The AI tab is full: hide one to add another.
+The Windows logo in your accent colour, or in Windows' blue
+The backup couldn't be restored. Nothing was changed.
+The backup couldn't be saved.
+The clipboard has no link or program path.
+The closed island stays a thin line; hover it to see the music
+The dock sits in the middle of this edge
+The last ones show here
+The link didn't answer: check the internet connection, or copy it again.
+The notch already shows the time when nothing is playing
+The one playing
+The picture service didn't answer
+The shelf is full
+The update couldn't be put in place. Nothing has changed.
+The update is being fetched again
+The weather service didn't answer
+The window couldn't be opened.
+Their copies stay out of the history
+Theme
+Theme, shape and size of the island
+Themes
+Themes without an accent of their own use it, and follow when it changes
+Then go to another folder or app and drag them out again
+There is no room for the pictures
+There is no room to work in
+There is no update
+There is no wallpaper of your own to go back to
+These never pop up
+Thin line
+Thin line thickness
+Thin line while music plays
+This file can't be made into that format
+This file can't be read: {}
+This file couldn't be converted
+This file isn't whole ({} names)
+This is Simbol {}
+This is no Simbol backup, or it is damaged.
+This is the newest
+This needs Microsoft Office or LibreOffice
+This replaces your settings, notes, tasks and reminders.
+Thunderstorm
+Time's up
+Timer
+To drag out again anywhere
+To {}  ·  {}%
+Today
+Today {} to {}
+Today's
+Todo
+Tomorrow
+Tools
+Top
+Touchpad
+Town or city
+Tray icons
+Troubleshoot
+Try again
+Try another word, or another tab
+Turn auto-hide off
+Turn auto-hide on
+Turn off an app's banners in Windows to see it only here
+Turn on location for desktop apps to see networks
+Turn on the color filter shortcut in Settings once
+Type your town to see it here
+Typing
+Under the record: the apps' icons, without their names
+Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.
+Unknown title
+Unpin from taskbar
+Unread badges
+Until {}
+Untitled window
+Up to 8 calendars can be followed.
+Update
+Update ready
+Updated
+Updates
+Updates come from the Microsoft Store
+Use Simbol's taskbar
+VPN
+Version {}
+Violet
+Voice access
+Volume
+Volume mixer
+Volume per app
+Volume with the wheel
+Volume, Wi-Fi and more in one click
+Wait for this one first
+Wallpaper
+Wallpapers
+Weather
+Website
+Weekday
+What drops down from the island
+What the closed island shows
+What you copy, kept for later
+Whatever you start shows up here
+When a network connects or disconnects
+When nothing is playing
+When several apps have music, the island shows this one
+Where Simbol goes
+Where things are kept, and the version
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English
+Which assistants the AI tab shows
+Which monitor shows the island
+Which one?
+Which tabs the open island has, and their keys
+While something plays
+Wi-Fi
+Wi-Fi is off
+Wi-Fi or cable; a click shows how fast it is
+Wider while music plays, with the title and artist beside the cover
+Widgets
+Windows
+Windows Security
+Windows Update
+Windows accent colour
+Windows asks for your permission once
+Windows asks once; Simbol then restarts
+Windows behind don't show through; music colours still do
+Windows blue
+Windows can't read that picture
+Windows couldn't join {}
+Windows couldn't list Wi-Fi networks
+Windows couldn't switch the display mode
+Windows didn't allow it just now
+Windows didn't change the mobile hotspot
+Windows didn't take the certificate
+Windows didn't take the picture
+Windows didn't turn {} on
+Windows features
+Windows go under the dock
+Windows has no support for this file's format
+Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.
+Windows kept {} on
+Windows notifications in the island
+Windows refused the change
+Windows refused the change ({})
+Windows tool
+Windows' folder wasn't found
+Windows' picture support is missing
+Windows' search isn't running, so files are left out
+Wired
+With Auto-hide off: maximised windows fill the screen
+With Auto-hide on
+With more than one screen
+Without it, right-click the island for Settings and Quit
+Without it, the strip lights up only under the pointer
+Working on it…
+Write something down…
+W{}
+Yesterday
+You're all caught up
+Your calendars
+Your info
+Your {} minute timer
+Yours
+admin
+min
+not on this PC yet
+now
+permission wasn't given
+there is no app to update
+under 1 min
+{} PDFs
+{} a day
+{} bytes
+{} days ago
+{} documents
+{} done
+{} events
+{} files saved
+{} free
+{} h
+{} h {} min
+{} is out of range
+{} is ready
+{} is taken by another app. Pick other keys in Settings.
+{} min
+{} more, scroll here
+{} on the shelf
+{} pictures
+{} presentations
+{} sound files
+{} spreadsheets
+{} videos
+{} — {} windows
+{}, feels like {}
+{}: open the island and click Update
+{}d
+{}h
+{}m

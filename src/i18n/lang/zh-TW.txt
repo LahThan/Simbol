@@ -1,0 +1,774 @@
+# Simbol translations: 繁體中文 (Chinese, Traditional) (zh-TW)
+#
+# One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
+# Keep every {} : a number or a name goes there. You may move it within the sentence,
+# or write {0}, {1}... to put the values in another order.
+# Lines starting with # are comments. Text with no line here shows in English.
+# Don't translate Simbol, Windows, or names of other products.
++{} background	+{} 背景
++{} more	+{} 項
+0 min	0 分鐘
+1 event	1 個活動
+7 days	7 天
+A note before events	活動前提醒
+A thin strip at the end of the dock	工作列末端的細條
+AI	AI
+About this PC	系統資訊
+Accent colour	強調色
+Accessibility	協助工具
+Activation	啟用
+Add a time, like 6pm or tomorrow	請加上時間，例如 6pm 或 tomorrow
+Airplane mode	飛航模式
+All	全部
+All apps	所有應用程式
+All day	全天
+Allow it in Windows Settings › Privacy & security › Notifications	請在 Windows 設定 › 隱私權與安全性 › 通知中允許
+Alt+`	Alt+`
+Alt+Space	Alt+Space
+Always	始終
+Animation speed	動畫速度
+Anime	動漫
+App	應用程式
+Appearance	外觀
+Apps listed in the Task Manager tab	工作管理員索引標籤中顯示的應用程式數
+Apps on each screen	每個螢幕上的應用程式
+Apps, Windows settings and your files, by name	依名稱搜尋應用程式、Windows 設定與檔案
+Area	區域
+Auto	自動
+Auto-hide	自動隱藏
+Background	背景
+Battery opens	按一下電池時開啟
+Behaviour	行為
+Black	黑色
+Bluetooth	藍牙
+Bluetooth and devices	藍牙和其他裝置
+Bluetooth devices	藍牙裝置
+Bluetooth is off	藍牙已關閉
+Bottom	底部
+Brightness	亮度
+Built-in screen	內建螢幕
+Click	點選
+Ctrl+Shift+Space	Ctrl+Shift+Space
+Device Manager	裝置管理器
+Disk Management	磁碟管理
+Environment variables	環境變數
+Group Policy	群組原則
+Hover	懸停
+Local Security Policy	本機安全性原則
+Network connections	網路連線
+Open island	開啟島嶼
+Open island key	開啟島嶼的按鍵
+Opens or closes the island from any app	從任何應用程式開啟或關閉島嶼
+Point at the closed island, or click it	將游標置於關閉的島嶼上，或點選它
+Power plans	電源計畫
+Programs and Features	程式和功能
+Screen {}	螢幕 {}
+Brightness can't be changed on this screen	無法更改此螢幕的亮度
+Busy	忙碌
+CPU	CPU
+Calendar	行事曆
+Calm	舒緩
+Camera	攝影機
+Can't be read	無法讀取
+Cancel	取消
+Caps Lock	大寫鎖定
+Cast	投放
+Change	更改
+Changing…	正在更改…
+Check for updates	檢查更新
+Checking the link…	正在檢查連結…
+Choose files	選擇檔案
+City	城市
+Clear	清除
+Clear all	全部清除
+Clear all?	全部清除？
+Clear unpinned?	清除未固定項？
+Clear?	清除？
+Clicking an item also pastes it where you were typing	按一下項目時，也會將其貼上到你正在輸入的位置
+Clipboard	剪貼簿
+Clipboard history	剪貼簿歷程記錄
+Clipboard history, screenshots and wallpapers	剪貼簿歷程記錄、螢幕截圖和桌布
+Clipboard settings	剪貼簿設定
+Clock	時鐘
+Clock on the dock	工作列上的時鐘
+Close	關閉
+Close after leaving	離開後關閉
+Close all windows	關閉所有視窗
+Close window	關閉視窗
+Closed corners	收起時圓角
+Closed height	收起時高度
+Clock size	時鐘大小
+Closed width	收起時寬度
+Closing…	正在關閉…
+Cloudy	陰
+Color filters	顏色濾鏡
+Colors	顏色
+Colours of the island	靈動島的顏色
+Connect	連線
+Connected	已連線
+Connected, secured	已連線，安全
+Convert	轉換
+Convert files	轉換檔案
+Converted	已轉換
+Copied, and kept in the Tools tab	已複製，並儲存在“工具”索引標籤中
+Copy	複製
+Copy screenshots	複製螢幕截圖
+Copy text, links, pictures or files and they show up here	複製文字、連結、圖片或檔案後，它們會顯示在這裡
+Copy the ICS link, then press Paste link.	複製 ICS 連結，然後按“貼上連結”。
+Copy the link, then press Paste link.	複製連結，然後按“貼上連結”。
+Copy “Secret address in iCal format”, then press Paste link.	複製“iCal 格式的私密地址”，然後按“貼上連結”。
+Couldn't be opened	無法開啟
+Couldn't keep a copy of your own wallpaper, so nothing was changed	無法保留你自己的桌布副本，因此未做任何更改
+Couldn't save the picture	無法儲存圖片
+Couldn't save the picture: {}	無法儲存圖片：{}
+Counts an app's new notifications on its icon	在應用程式圖示上顯示新通知數
+Ctrl+Print Screen	Ctrl+Print Screen
+Ctrl+Shift+S	Ctrl+Shift+S
+Ctrl+Space	Ctrl+Space
+DISK	磁碟
+Daily	每日
+Data & about	資料和關於
+Data folder	資料資料夾
+Data usage	資料使用量
+Date and time	日期和時間
+Date on the island's clock	靈動島時鐘上的日期
+Day and month	日和月
+Default apps	預設應用程式
+Delete it?	刪除？
+Delete settings and history too	同時刪除設定和歷程記錄
+Disconnect	斷開連線
+Display	螢幕
+Drag all	全部拖曳
+Drag over an area, or click a window  ·  Enter takes everything  ·  Esc	拖曳選擇區域，或按一下視窗  ·  Enter 擷取全部  ·  Esc
+Drive {}	磁碟機 {}
+Drives	磁碟機
+Drizzle	毛毛雨
+Drop files here	將檔案拖放到此處
+Drop pictures, videos or documents here	將圖片、影片或文件拖放到此處
+Duplicate	複製
+Dynamic Island and dock	靈動島和工作列
+Empty pill	空膠囊
+End	結束
+Energy saver	節能模式
+Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes	Enter 開啟  ·  Ctrl+Enter 顯示所在資料夾  ·  Esc 關閉
+Events from the calendars you use	來自你所用行事曆的活動
+Every screen	所有螢幕
+Extend	延伸
+Fetched from LRCLIB using only the song title and artist	只用歌曲名稱和歌手從 LRCLIB 取得
+File shelf	檔案架
+Files	檔案
+Find “Calendar Subscription URL” (or a project's “Project calendar feed”).	找到「行事曆訂閱 URL」（或專案的「專案行事曆來源」）。
+Floating	懸浮
+Floating shape only	僅限懸浮形狀
+Fog	霧
+Folder	資料夾
+Folder with 1 item	資料夾（1 個項目）
+Folder with 10,000 items or more	資料夾（10,000 個或更多項目）
+Folder with {} items	資料夾（{} 個項目）
+Follow mouse	跟隨滑鼠
+Fonts	字型
+For the weather in the Widgets tab	用於「小工具」索引標籤中的天氣
+Force end	強制結束
+Forest	森林
+Found 1 event in {} ✓	在 {} 中找到 1 個活動 ✓
+Found {} events in {} ✓	在 {1} 中找到 {0} 個活動 ✓
+From the section you switch "Daily" on for in the Wallpapers tab	來自你在“桌布”索引標籤中開啟了“每日”的分類
+GPU	GPU
+Game Mode	遊戲模式
+Games and videos get the whole screen	讓遊戲和影片佔滿整個螢幕
+Gap from edge	與邊緣的間距
+Gap from top	與頂部的間距
+General	一般
+Get LibreOffice	取得 LibreOffice
+Getting today's pictures…	正在取得今日圖片…
+Ghibli	吉卜力
+GitHub couldn't be asked	無法連線到 GitHub
+Glass	玻璃
+Google Calendar, Outlook or Todoist, by their secret link	透過私密連結新增 Google 日曆、Outlook 或 Todoist
+Graphite	石墨
+Hang from the edge like the notch, or float above it	像瀏海一樣貼住邊緣，或懸浮在邊緣上方
+Hanging	貼邊
+Hanging joins the top edge like a laptop notch	貼邊時會像筆記型電腦的瀏海一樣貼合頂部邊緣
+Heavy rain	大雨
+Hidden (password). Click to copy it again.	已隱藏（密碼）。按一下可再次複製。
+Hidden on screen and encrypted for your Windows account	在螢幕上隱藏，並針對你的 Windows 帳戶加密
+Hide in fullscreen	全螢幕時隱藏
+Hide the dock	隱藏工作列
+Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.	開啟後會隱藏 Windows 工作列。在工作列上按右鍵可選擇「顯示 Windows 工作列」。
+Hold it down and drag	按住並拖曳
+How fast the dock moves	工作列的移動速度
+How large the app icons are	應用程式圖示的大小
+How long the pointer rests before it opens	指標停留多久後開啟
+How long volume, caps lock… popups stay	音量、大寫鎖定等快顯視窗的顯示時長
+How quickly the island opens and closes	靈動島開啟和關閉的速度
+How thick the dock is	工作列的粗細
+How thick the line is over maximised windows	視窗最大化時細線的粗細
+Icon size	圖示大小
+Icon zoom	圖示放大
+Icons grow under the pointer	指標下方的圖示會放大
+Images	圖片
+In Explorer and on the desktop; arrow keys go on, Space or Esc closes	在檔案檔案總管和桌面中；方向鍵切換，空白鍵或 Esc 關閉
+In {} days	{} 天後
+Install	安裝
+Install and restart	安裝並重新啟動
+Install update	安裝更新
+Installed apps	已安裝的應用程式
+Installing. Windows asks for your permission for notifications…	正在安裝。Windows 會向你要求通知的權限…
+Installing…	正在安裝…
+Into Word it needs Office or LibreOffice	轉換為 Word 需要 Office 或 LibreOffice
+Into another format	轉為其他格式
+Island	靈動島
+Island in the music's colour	靈動島隨音樂變色
+It couldn't be put in that folder: {}	無法放入該資料夾：{}
+It couldn't be saved	無法儲存截圖
+It couldn't be started: {}	無法啟動：{}
+It is in {}	位於 {}
+It starts with Windows, for this account only.	僅對此帳戶隨 Windows 啟動。
+It stays on your PC. Off in Settings, Tabs.	資料僅儲存在本機。可在“設定 › 索引標籤”中關閉統計。
+Items to keep	保留項目數
+Its settings and history are gone too.	其設定和歷程記錄也已刪除。
+Its settings are kept for the next time.	其設定已保留，供下次使用。
+Keep on the shelf	放到檔案架
+Keep password copies	保留複製的密碼
+Keep pill	保留膠囊
+Keep what you copy	保留複製的內容
+Kept in the Tools tab	已儲存在“工具”索引標籤中
+Language	語言
+Language and region	語言與地區
+Last: {}	上次：{}
+Last: {} · {}	上次：{} · {}
+Left	左側
+LibreOffice couldn't convert that file	LibreOffice 無法轉換該檔案
+LibreOffice isn't there any more	LibreOffice 已不存在
+LibreOffice took too long	LibreOffice 花費時間過長
+Light	淺色
+Links	連結
+Live captions	即時字幕
+Loading controls…	正在載入控制元件…
+Location	位置
+Lock screen	鎖定畫面
+Look for updates	自動檢查更新
+Looking outside…	正在取得天氣…
+Looking…	正在查詢…
+Looking… Windows may ask for your location first	正在查詢… Windows 可能會先請求你的位置
+Lower shows more of what is behind the island and the dock	越低，越能看到靈動島和工作列後面的內容
+Lyrics and colours while something plays	播放時顯示歌詞和顏色
+Magnifier	放大鏡
+Main screen	主螢幕
+Make it…	轉換為…
+Make them… (one PDF for all)	轉換為…（全部合成一個 PDF）
+Measuring…	正在測量…
+Memory	記憶體
+Microphone	麥克風
+Microphone in use	麥克風正在使用
+Microphone is muted	麥克風已靜音
+Microphone mute	麥克風靜音
+Microphone on the dock	工作列上的麥克風
+Minimal	極簡
+Mirror Windows notifications in the island	在靈動島中同步顯示 Windows 通知
+Mobile hotspot	行動熱點
+Mobile hotspot isn't available on this connection	此連線無法使用行動熱點
+Mono audio	單聲道音訊
+More Bluetooth settings	更多藍牙設定
+More Wi-Fi settings	更多 Wi-Fi 設定
+More accessibility settings	更多協助工具設定
+More apps	更多應用程式
+More display settings	更多顯示設定
+More files	更多檔案
+Mostly clear	大致晴朗
+Mouse	滑鼠
+Move	移動
+Multitasking	多工處理
+Music	音樂
+Muted	已靜音
+Muted apps	已靜音的應用程式
+NET	網路
+NPU	NPU
+Narrator	朗讀程式
+Nature	自然
+Nearby sharing	鄰近分享
+Needs Office or LibreOffice (free)	需要 Office 或 LibreOffice（免費）
+Needs a password: opening Windows' Wi-Fi list	需要密碼：正在開啟 Windows 的 Wi-Fi 清單
+Network and internet	網路與網際網路
+New note	新增筆記
+New notifications drop down from the island	新通知會從靈動島下拉顯示
+New notifications from your apps show up here	應用程式的新通知會顯示在這裡
+New wallpaper every day	每天換新桌布
+Next to the original, which is unchanged	儲存在原檔案旁邊，原檔案不變
+Next: {}	下一個：{}
+Night light	夜間光線
+Night light can't be changed on this Windows build	此 Windows 版本無法更改夜間光線
+No Wi-Fi adapter	沒有 Wi-Fi 介面卡
+No lyrics for this track	此曲目沒有歌詞
+No matches	無相符的結果
+No more fit	已滿
+No networks found	未找到網路
+No output device	沒有輸出裝置
+No paired devices	沒有已配對的裝置
+No place by that name	找不到該地點
+No screenshot	截圖失敗
+No sound device	沒有聲音裝置
+No wireless displays found	未找到無線顯示器
+None. Use the bell-off button on a notification to mute its app.	無。在通知上按靜音鈴鐺按鈕，即可將其應用程式靜音。
+Normal	正常
+Not adjustable on this screen	此螢幕不可調整
+Not all converted	未全部轉換
+Not available	不可用
+Not converted	未轉換
+Not converted: {}	未轉換：{}
+Not converted: {} and {} more	未轉換：{} 及另外 {} 個
+Not read yet	尚未讀取
+Not set up	未設定
+Not saved. Simbol can't write to its folder: {}	未儲存。Simbol 無法寫入其資料夾：{}
+Not saved. There is a mistake in config.toml.	未儲存。config.toml 中有錯誤。
+Not supported on this Windows build	此 Windows 版本不支援
+Not there now	已不在原處
+Notch	瀏海
+Notes	筆記
+Nothing came out of that file	轉換後未產生檔案
+Nothing copied yet	尚未複製任何內容
+Nothing counted here yet	尚未記錄螢幕使用時間
+Nothing on this day	這一天沒有活動
+Nothing playing	未在播放
+Notification access is off	通知存取權限已關閉
+Notifications	通知
+Notifications aren't set up: {}. You can do it later in the Notifications tab.	通知未設定：{}。你可以稍後在“通知”索引標籤中設定。
+Notifications couldn't be set up: {}	無法設定通知：{}
+Notifications in the island	靈動島中的通知
+Notifications need your permission	通知需要取得你的權限
+Notifications: not set up yet: see the Notifications tab	通知：尚未設定，請檢視“通知”索引標籤
+Notifications: set up	通知：已設定
+Ocean	海洋
+Of the words in the island, the dock and Settings	靈動島、工作列和設定中的文字
+Off	關
+Off: nothing is counted. It never leaves your PC.	關閉此索引標籤後將停止統計螢幕使用時間。資料僅儲存在本機。
+Office couldn't be started	無法啟動 Office
+Office couldn't convert that file	Office 無法轉換該檔案
+Office took too long	Office 花費時間過長
+On	開
+On GitHub, every hour; they are installed when you say so	每小時在 GitHub 上檢查一次；經你同意後才安裝
+On the island, 10 minutes before each one starts	在每個活動開始前 10 分鐘顯示在靈動島上
+On the left, under “Settings for my calendars”, pick a calendar.	在左側的「我的日曆設定」下，選擇一個日曆。
+One moment	請稍候
+Only icons on the buttons	按鈕上僅顯示圖示
+Only open apps	僅已開啟的應用程式
+Only read: Simbol never changes your calendar.	唯讀：Simbol 絕不會更改你的行事曆。
+Only that screen's	僅該螢幕上的
+Opacity	不透明度
+Open	開啟
+Open Google Calendar's settings with the button below.	使用下方的按鈕開啟 Google 日曆的設定。
+Open Outlook's shared calendar settings with the button below.	使用下方的按鈕開啟 Outlook 的共用行事曆設定。
+Open Simbol when you sign in	登入時開啟 Simbol
+Open Todoist's integration settings with the button below.	使用下方的按鈕開啟 Todoist 的整合設定。
+Open after hovering	懸停後開啟
+Open config file	開啟設定檔
+Open corners	展開時圓角
+Open data folder	開啟資料資料夾
+Open height	展開時高度
+Open width	展開時寬度
+Open {}	開啟 {}
+Opens Windows' search	開啟 Windows 搜尋
+Opens the Search tab from any app	在任何應用程式中開啟“搜尋”索引標籤
+Over maximised windows	視窗最大化時
+PC screen only	僅電腦螢幕
+Paired	已配對
+Partly cloudy	多雲
+Paste link	貼上連結
+Paste on click	按一下即貼上
+Pause notch	暫停瀏海
+Paused	已暫停
+Permission wasn't given	未取得權限
+Photos	照片
+Pick an area or a window, from any app	在任何應用程式中選擇區域或視窗
+Pin to taskbar	固定到工作列
+Pinned items are always kept	已固定的項目始終保留
+Simbol Settings	Simbol 設定
+Simbol Setup	Simbol 安裝程式
+Simbol is removed	Simbol 已解除安裝
+Simbol is running	Simbol 正在執行
+Simbol is still in use: {}	Simbol 仍在使用中：{}
+Simbol is still running and couldn't be closed: {}	Simbol 仍在執行，無法關閉：{}
+Simbol isn't in that folder any more	Simbol 已不在該資料夾中
+Simbol needs Windows 11, or Windows 10 version 2004 or later.	Simbol 需要 Windows 11，或 Windows 10 版本 2004 或更新版本。
+Simbol's controls on the island, or Windows' quick settings	靈動島上的 Simbol 控制元件，或 Windows 快速設定
+Simbol's own dock	Simbol 自己的工作列
+Popup time	快顯視窗顯示時間
+Popups	快顯視窗
+Power and battery	電源和電池
+Press Enter to save	按 Enter 儲存
+Preview files with Space	按空白鍵預覽檔案
+Printers and scanners	印表機和掃描器
+Privacy and security	隱私權與安全性
+Project	投影
+Project page	專案主頁
+Push the pointer against the edge to bring the dock back	將指標推向邊緣即可喚回工作列
+Quick	快速
+Quick Controls	快速控制
+Quit	結束
+RAM	RAM
+Rain	雨
+Recent	最近
+Recovery	復原
+Reminder	提醒
+Remote Desktop	遠端桌面
+Remove	解除安裝
+Remove Simbol	解除安裝 Simbol
+Remove Simbol from this PC?	要從此電腦解除安裝 Simbol 嗎？
+Removing. Windows may ask for your permission…	正在解除安裝。Windows 可能會向你要求權限…
+Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	將指標停在螢幕頂部的靈動島上即可開啟。它會隨 Windows 啟動；此項及其他所有選項都在其設定中。
+Restart	重新啟動
+Right	右側
+Rose	玫瑰
+Same as Windows	與 Windows 相同
+Saved as {}	已另存為 {}
+Saved just now	剛剛已儲存
+Saved {} ago	{}前已儲存
+Say Yes when Windows asks	Windows 詢問時，請選擇“是”
+Screen	螢幕
+Screen time	螢幕使用時間
+Screens	螢幕
+Screenshot	螢幕截圖
+Screenshot key	截圖快速鍵
+Screenshot taken	已截圖
+Search	搜尋
+Search key	搜尋快速鍵
+Search on the dock	工作列上的搜尋
+Search the web for “{}”	在網路上搜尋「{}」
+Second screen only	僅第二螢幕
+Secured	安全
+Set up	設定
+Setting up	正在設定
+Settings	設定
+Settings and clipboard history live here	設定和剪貼簿歷程記錄儲存在這裡
+Settings error	設定錯誤
+Shape	形狀
+Show Windows taskbar	顯示 Windows 工作列
+Show Windows' taskbar	顯示 Windows 工作列
+Show desktop	顯示桌面
+Show hidden icons	顯示隱藏的圖示
+Show it	顯示檔案
+Show notch	顯示瀏海
+Show notifications	顯示通知
+Show tray icon	顯示系統匣圖示
+Showers	陣雨
+Shown beside the time; Windows means your short date	顯示在時間旁邊；Windows 即你的短日期格式
+Shows when it's muted or in use; a click opens its settings	麥克風靜音或使用中時顯示，按一下可開啟麥克風設定
+Shrink to a thin line so it never covers tabs	縮成細線，避免遮擋索引標籤
+Side	位置
+Sign-in options	登入選項
+Size	大小
+Snow	雪
+Solid when closed	收起時不透明
+Some files are still in use: {}	部分檔案仍在使用中：{}
+Sound	聲音
+Sound devices	聲音裝置
+Sound output	聲音輸出
+Space	太空
+Space between an island dock and the screen edge	靈動島樣式工作列與螢幕邊緣的間距
+Speakers	喇叭
+Start	開始
+Start settings	“開始”設定
+Start with Windows	隨 Windows 啟動
+Startup apps	啟動應用程式
+Startup, updates and where the island shows	啟動、更新和靈動島顯示位置
+Sticky keys	相黏鍵
+Sticky keys aren't available	相黏鍵不可用
+Stopped; the rest wasn't converted	已停止；其餘檔案未轉換
+Storage	儲存
+Sunset	日落
+Synced lyrics	同步歌詞
+System properties	系統屬性
+Tabs	索引標籤
+Task Manager	工作管理員
+Task Manager order	工作管理員排序
+Task Manager rows	工作管理員行數
+Taskbar	工作列
+Taskbar settings	工作列設定
+Tasks	任務
+Temperature	溫度
+Text	文字
+Text size	文字大小
+That PDF can't be read	無法讀取該 PDF
+That calendar is here already.	該行事曆已新增。
+That device can only be connected from Windows' Bluetooth settings	該裝置只能從 Windows 藍牙設定中連線
+That didn't work	操作未成功
+That file can't be read	無法讀取該檔案
+That file has a password	該檔案受密碼保護
+That file has no name	該檔案沒有名稱
+That folder can't be written to	無法寫入該資料夾
+That isn't a calendar link: copy the link first, then press Paste link.	這不是行事曆連結：請先複製連結，再按“貼上連結”。
+That kind of file can't be converted	無法轉換此類檔案
+That link gives a web page, not a calendar: copy the secret (iCal) address.	該連結指向網頁而非行事曆：請複製私密（iCal）地址。
+That picture couldn't be written	無法寫入該圖片
+That time is over	該時間已過
+The dock sits in the middle of this edge	工作列位於此邊緣的中間
+The last ones show here	最近的截圖會顯示在這裡
+The link didn't answer: check the internet connection, or copy it again.	連結沒有回應：請檢查網路連線，或重新複製。
+The notch already shows the time when nothing is playing	未播放時，瀏海已會顯示時間
+The picture service didn't answer	圖片服務沒有回應
+The shelf is full	檔案架已滿
+The update couldn't be put in place. Nothing has changed.	無法套用更新。未做任何更改。
+The update is being fetched again	正在重新下載更新
+The weather service didn't answer	天氣服務沒有回應
+The window couldn't be opened.	無法開啟視窗。
+Theme	主題
+Theme, shape and size of the island	靈動島的主題、形狀和大小
+Themes	主題
+Themes without an accent of their own use it, and follow when it changes	本身沒有強調色的主題會使用它，並隨其變化而變
+Then go to another folder or app and drag them out again	然後切換到其他資料夾或應用程式，再將其拖出
+There is no room for the pictures	沒有空間存放圖片
+There is no room to work in	無法建立臨時資料夾
+There is no update	沒有可用更新
+There is no wallpaper of your own to go back to	沒有可還原的你自己的桌布
+These never pop up	這些應用程式的通知不會從靈動島跳出
+Thin line	細線
+Thin line thickness	細線粗細
+This file can't be made into that format	此檔案無法轉換為該格式
+This file can't be read: {}	無法讀取此檔案：{}
+This file couldn't be converted	無法轉換此檔案
+This file isn't whole ({} names)	此檔案不完整（{} 個名稱）
+This is Simbol {}	這是 Simbol {}
+This is the newest	已是最新版本
+This needs Microsoft Office or LibreOffice	需要 Microsoft Office 或 LibreOffice
+Thunderstorm	雷雨
+Time's up	時間到
+Timer	計時器
+To drag out again anywhere	可隨時拖出到任意位置
+To {}  ·  {}%	轉換為 {}  ·  {}%
+Today	今天
+Today {} to {}	今天 {} 至 {}
+Today's	今日
+Tomorrow	明天
+Tools	工具
+Top	頂部
+Touchpad	觸控板
+Town or city	城鎮或城市
+Troubleshoot	疑難解答
+Try again	重試
+Try another word, or another tab	換個詞，或換個索引標籤試試
+Turn auto-hide off	關閉自動隱藏
+Turn auto-hide on	開啟自動隱藏
+Turn on location for desktop apps to see networks	開啟桌面應用程式的位置存取權限以檢視網路
+Turn on the color filter shortcut in Settings once	請先在設定中開啟一次顏色濾鏡快速鍵
+Type your town to see it here	輸入你所在的城鎮即可在此顯示
+Typing	輸入
+Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.	在「發布日曆」下，選擇一個日曆和「可以檢視所有詳細資訊」，然後按「發布」。
+Under the record: the apps' icons, without their names	唱片下方：應用程式的圖示，不顯示名稱
+Unknown title	未知標題
+Unpin from taskbar	從工作列取消固定
+Unread badges	未讀徽章
+Until {}	直到 {}
+Untitled window	無標題視窗
+Up to 8 calendars can be followed.	最多可追蹤 8 個行事曆。
+Update	更新
+Update ready	更新已就緒
+Updated	已更新
+Updates	更新
+Updates come from the Microsoft Store	更新來自 Microsoft Store
+Use Simbol's taskbar	使用 Simbol 的工作列
+VPN	VPN
+Version {}	版本 {}
+Violet	紫羅蘭
+Voice access	語音存取
+Volume	音量
+Volume mixer	音量混音器
+Wait for this one first	請先等待目前的工作完成
+Wallpaper	桌布
+Wallpapers	桌布
+Weather	天氣
+What drops down from the island	從靈動島下拉顯示的內容
+What the closed island shows	靈動島收起時顯示的內容
+What you copy, kept for later	保留你複製的內容，供以後使用
+Whatever you start shows up here	你啟動的任何程式都會顯示在這裡
+When nothing is playing	未播放時
+Where Simbol goes	Simbol 的安裝位置
+Where things are kept, and the version	資料存放位置和版本
+Which monitor shows the island	在哪個顯示器上顯示靈動島
+Which tabs the open island has, and their keys	靈動島展開後的索引標籤及其快速鍵
+While something plays	播放時
+Wi-Fi	Wi-Fi
+Wi-Fi is off	Wi-Fi 已關閉
+Widgets	小工具
+Windows	Windows
+Windows Security	Windows 安全性
+Windows Update	Windows 更新
+Windows accent colour	Windows 強調色
+Windows asks for your permission once	Windows 只會向你要求一次權限
+Windows asks once; Simbol then restarts	Windows 會詢問一次，隨後 Simbol 將重新啟動
+Windows behind don't show through; music colours still do	後方視窗不會透出；音樂顏色仍會顯示
+Windows can't read that picture	Windows 無法讀取該圖片
+Windows couldn't join {}	Windows 無法連線到 {}
+Windows couldn't list Wi-Fi networks	Windows 無法列出 Wi-Fi 網路
+Windows couldn't switch the display mode	Windows 無法切換顯示模式
+Windows didn't allow it just now	Windows 剛剛未允許此操作
+Windows didn't change the mobile hotspot	Windows 未更改行動熱點
+Windows didn't take the certificate	Windows 未接受該憑證
+Windows didn't take the picture	Windows 未接受該圖片
+Windows didn't turn {} on	Windows 未能開啟 {}
+Windows features	Windows 功能
+Windows has no support for this file's format	Windows 不支援此檔案的格式
+Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows 找不到你的藍牙裝置。如果 Windows 自己的藍牙頁面也持續搜尋中，可以讓 Windows 檢查問題。
+Windows kept {} on	Windows 使 {} 保持開啟
+Windows notifications in the island	靈動島中的 Windows 通知
+Windows refused the change	Windows 拒絕了此更改
+Windows refused the change ({})	Windows 拒絕了此更改（{}）
+Windows tool	Windows 工具
+Windows' folder wasn't found	未找到 Windows 資料夾
+Windows' picture support is missing	缺少 Windows 圖片支援元件
+Windows' search isn't running, so files are left out	Windows 搜尋未執行，因此不會列出檔案
+With Auto-hide on	開啟自動隱藏時
+With more than one screen	有多個螢幕時
+Working on it…	正在處理…
+Write something down…	寫點什麼…
+W{}	第 {} 週
+Yesterday	昨天
+You're all caught up	已全部檢視
+Your calendars	你的行事曆
+Your info	帳戶資訊
+Your {} minute timer	你的 {} 分鐘計時器
+Yours	你的
+admin	系統管理員
+min	分鐘
+not on this PC yet	尚未下載到此電腦
+now	剛剛
+permission wasn't given	未取得權限
+there is no app to update	沒有要更新的應用程式
+under 1 min	不到 1 分鐘
+{} PDFs	{} 個 PDF
+{} a day	每天 {}
+{} bytes	{} 位元組
+{} days ago	{} 天前
+{} documents	{} 個文件
+{} events	{} 個活動
+{} files saved	已儲存 {} 個檔案
+{} free	可用 {}
+{} h	{} 小時
+{} h {} min	{} 小時 {} 分鐘
+{} is out of range	{} 不在範圍內
+{} is ready	{} 已就緒
+{} is taken by another app. Pick other keys in Settings.	{} 已被其他應用程式佔用。請在“設定”中選擇其他快速鍵。
+{} min	{} 分鐘
+{} more, scroll here	還有 {} 項，在此捲動
+{} on the shelf	檔案架上有 {} 項
+{} pictures	{} 張圖片
+{} presentations	{} 個簡報
+{} sound files	{} 個音訊檔案
+{} spreadsheets	{} 個試算表
+{} videos	{} 個影片
+{} — {} windows	{} — {} 個視窗
+{}, feels like {}	{}，體感 {}
+{}: open the island and click Update	{}：開啟靈動島並按一下“更新”
+{}d	{}天
+{}h	{}小時
+{}m	{}分鐘
+Open network	開放網路
+Clear sky	晴
+Thin line while music plays	播放音樂時保持細線
+The closed island stays a thin line; hover it to see the music	收起的靈動島保持為細線；懸停即可檢視音樂
+Song title on the closed island	收起的靈動島上顯示歌名
+Wider while music plays, with the title and artist beside the cover	播放音樂時變寬，在封面旁顯示歌名和歌手
+Windows go under the dock	視窗延伸到工作列下方
+With Auto-hide off: maximised windows fill the screen	關閉自動隱藏時：最大化的視窗佔滿整個螢幕
+Line on Show desktop	顯示桌面上的線條
+Without it, the strip lights up only under the pointer	關閉後，該區域僅在指標經過時亮起
+Volume with the wheel	用滾輪調整音量
+Scroll over the dock to turn the volume	在工作列上捲動以調整音量
+End task	結束任務
+Keyboard language	鍵盤語言
+Shown when you have more than one; a click switches	有多種鍵盤語言時顯示，按一下可切換語言
+Start button	開始按鈕
+The Windows logo in your accent colour, or in Windows' blue	Windows 標誌使用你的強調色或 Windows 藍色
+Windows blue	Windows 藍色
+Keep room for the island	為靈動島預留空間
+Maximised and snapped windows stop below it	最大化和貼齊的視窗會停在它下方
+Volume per app	依應用程式調整音量
+No app is playing sound	沒有應用程式在播放聲音
+Length	長度
+Fitted to its apps, or along the whole edge like Windows' taskbar	依應用程式調整長度，或像 Windows 工作列一樣佔滿整條邊
+Fit	自動調整
+Full width	全寬
+Full over maximised windows	有最大化視窗時全寬
+Network on the dock	工作列上的網路
+Wi-Fi or cable; a click shows how fast it is	顯示 Wi-Fi 或有線連線，按一下可檢視網速
+Network speed always shown	始終顯示網速
+Down and up beside the icon, every second	在圖示旁顯示下載和上傳速度，每秒更新
+Sound on the dock	工作列上的聲音
+Its level; a click opens the volume, the wheel over it turns it	顯示音量；按一下開啟音量控制，在圖示上捲動可調整音量
+Quick settings	快速設定
+Wired	有線
+Not connected	未連線
+Mono	黑白
+Quick settings button	快速設定按鈕
+Never	從不
+Add a reminder, e.g. Meeting 15:30	新增提醒，例如：會議 15:30
+Volume, Wi-Fi and more in one click	一鍵調整音量、Wi-Fi 等
+Desktop PCs only	僅限桌上型電腦
+Find an app	尋找應用程式
+No app matches	沒有相符的應用程式
+Apps not kept	已排除的應用程式
+Their copies stay out of the history	從這些應用程式複製的內容不會儲存在歷程記錄中。
+None. Use the button on a clipboard item to skip its app.	暫無。在剪貼簿項目上按按鈕，即可略過其來源應用程式。
+Ready to paste; each one is saved in your Screenshots folder too	可直接貼上；每張也會儲存在“螢幕截圖”資料夾中
+Without it, right-click the island for Settings and Quit	關閉後，在靈動島上按右鍵即可開啟設定或結束程式
+AI apps on this PC, a website, or any program	此電腦上的 AI 應用程式、網站或任何程式
+Add a task, e.g. Pay rent friday	新增待辦，例如：交房租 18:00
+Add your own	新增你自己的
+Apps show up here once they play something.	應用程式播放內容後會顯示在這裡。
+Assistants	助手
+Automatic	自動
+Click one to show or hide it in the AI tab	點選助手即可在 AI 索引標籤中顯示或隱藏該助手
+Click to add	點選新增
+It is in the AI tab already.	該助手已在 AI 索引標籤中。
+Looking for apps on this PC…	正在尋找此電腦上的應用程式…
+No AI apps found on this PC.	此電腦上未找到 AI 應用程式。
+The AI apps on this PC are all in the AI tab.	此電腦上的 AI 應用程式都已在 AI 索引標籤中。
+Nothing to do	沒有待辦
+Or copy a website's link or a program's path, then press Paste link.	或複製網站連結或程式路徑，然後按“貼上連結”。
+Other screen	其他螢幕
+Player to follow	優先顯示的播放器
+The AI tab is full: hide one to add another.	AI 索引標籤已滿。請先隱藏一個助手，才能再新增。
+The clipboard has no link or program path.	剪貼簿中沒有連結或程式路徑。
+The one playing	正在播放的應用程式
+Website	網站
+Weekday	星期
+When several apps have music, the island shows this one	多個應用程式同時播放音樂時，靈動島會顯示所選播放器
+Which assistants the AI tab shows	AI 索引標籤顯示哪些助手
+Pop up when Windows' banners are off	Windows 通知橫幅關閉時仍跳出提醒
+Turn off an app's banners in Windows to see it only here	在 Windows 中關閉該應用程式的通知橫幅，即可只在靈動島檢視提醒
+Support Simbol	支援 Simbol
+Start on the dock	在工作列上顯示“開始”
+Off: the Windows key still opens Start	關閉：仍可用 Windows 鍵開啟“開始”
+Todo	待辦
+{} done	已完成 {} 項
+Clock while music plays	播放音樂時顯示時鐘
+On the closed island, between the cover and the bars	在收起的靈動島上，位於封面和音柱之間
+Disconnected	已斷開
+When a network connects or disconnects	網路連線或斷開時
+Bluetooth devices disconnecting	藍牙裝置斷開連線
+Frequent	常用
+Pinned	已固定
+Tray icons	系統匣圖示
+Hidden	隱藏
+Centred	置中
+From the top	頂部
+Icons on a side dock	側邊工作列上的圖示
+Start at the top and add below, or centred along the side	從頂部開始並向下新增，或沿側邊置中
+Player doesn't report progress	該播放器未向系統回報進度
+Lyrics on closed island	收起的靈動島顯示歌詞
+Show the current line on the closed island while playing	播放時在收起的靈動島上顯示目前的歌詞行
+Always show clock in fullscreen	全螢幕模式下常駐顯示時鐘
+Keeps the clock pill visible even when a fullscreen app is open	開啟全螢幕應用程式或影片時仍保持頂部時鐘膠囊可見
+IME mode	輸入法模式
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	顯示中文、日文或韓文鍵盤目前輸入本國文字還是英文
+Which one?	是哪一個？
+Backup	備份
+Settings, notes, tasks and reminders in one file	設定、筆記、任務和提醒都在一個檔案裡
+Export	匯出
+Restore	還原
+Restore and restart	還原並重新啟動
+Saved. Anyone who has the file can read the notes in it.	已儲存。拿到這個檔案的人都能看到裡面的筆記。
+This replaces your settings, notes, tasks and reminders.	這會替換你的設定、筆記、任務和提醒。
+The backup couldn't be saved.	無法儲存備份。
+This is no Simbol backup, or it is damaged.	這不是 Simbol 備份，或者檔案已損壞。
+The backup couldn't be restored. Nothing was changed.	無法還原備份。沒有任何更改。
+Do not disturb	請勿打擾
