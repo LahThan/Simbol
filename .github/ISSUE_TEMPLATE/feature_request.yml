@@ -1,0 +1,28 @@
+name: Feature idea
+description: Something new for Simbol, or a change to what is there.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Simbol tries to stay small and fast, so not every idea can go in, but every one is read.
+        For a looser chat about an idea, [Discussions](https://github.com/LahThan/Simbol/discussions/categories/ideas) is a good place too.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What should Simbol do, and where (the island, the dock, Settings...)?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What would it help you do? What do you do today instead?
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: A sketch, a screenshot, or how another app does it.

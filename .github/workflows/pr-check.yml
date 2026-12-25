@@ -1,0 +1,54 @@
+# Checks every pull request for two things the PR template asks for:
+# the template's sections in the description, and no AI tools named as
+# co-authors in the commits. It reads only the PR's text and commit
+# messages; it never checks out or runs the PR's code.
+name: PR check
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  template:
+    name: Uses the PR template
+    runs-on: ubuntu-latest
+    steps:
+      - name: The description has the template's sections
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          missing=0
+          for section in "## What does this change?" "## How was it tested?" "## Checklist"; do
+            if ! grep -qF -- "$section" <<<"$BODY"; then
+              echo "::error::The description is missing \"$section\"."
+              missing=1
+            fi
+          done
+          if [ "$missing" = 1 ]; then
+            echo "::error::Please edit the PR description to follow the template: https://github.com/${{ github.repository }}/blob/main/.github/pull_request_template.md"
+            exit 1
+          fi
+          echo "The description follows the template."
+
+  coauthors:
+    name: No AI co-authors
+    runs-on: ubuntu-latest
+    steps:
+      - name: Commit messages name no AI tools as co-authors
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          found=$(gh api "repos/$REPO/pulls/$PR/commits" --paginate --jq '.[].commit.message' \
+            | grep -iE '^co-authored-by:.*(claude|anthropic|copilot|chatgpt|openai|gemini|cursor|codex|devin)' || true)
+          if [ -n "$found" ]; then
+            echo "$found"
+            echo "::error::A commit names an AI tool as co-author. Please remove those Co-Authored-By lines (for example with git rebase -i and reword) and push again."
+            exit 1
+          fi
+          echo "No AI co-authors."

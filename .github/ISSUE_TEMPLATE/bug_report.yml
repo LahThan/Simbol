@@ -1,0 +1,58 @@
+name: Bug report
+description: Something in Simbol doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check the [open issues](https://github.com/LahThan/Simbol/issues) first, in case it's there already.
+        Before you add screenshots, hide anything personal in them (names, files, Wi-Fi networks, messages).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be seen again?
+      description: The steps, one per line.
+      placeholder: |
+        1. Open the island
+        2. Click ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Simbol version
+      description: Settings → Data & about shows it.
+      placeholder: "1.2.9"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How is Simbol installed?
+      options:
+        - Setup from GitHub
+        - Portable zip from GitHub
+        - Microsoft Store
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win+R, type winver and press Enter.
+      placeholder: "Windows 11 24H2, build 26100"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Screenshots, other apps that may get in the way (for example taskbar tools), or anything that helps.

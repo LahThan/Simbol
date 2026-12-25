@@ -1,0 +1,22 @@
+name: build
+on: workflow_dispatch
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Sign the identity packages
+        shell: powershell
+        run: |
+          ./scripts/make-package.ps1
+          ./scripts/make-package.ps1 -Others
+      - run: cargo build --release
+      - name: Make the installer
+        shell: powershell
+        run: Copy-Item target/release/simbol.exe Simbol-Setup.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Simbol
+          path: Simbol-Setup.exe
+          if-no-files-found: error
