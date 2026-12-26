@@ -22,9 +22,9 @@ use offer::{Found, Offer};
 
 pub const PAGE: &str = "https://github.com/LahThan/Simbol";
 /// The videos about Simbol.
-pub const CHANNEL: &str = "https://www.youtube.com/@Thannnnnnnn";
+pub const CHANNEL: &str = "https://www.youtube.com/@Rover_Op";
 /// Where people can support the project with a coffee or a monthly amount.
-pub const SPONSOR: &str = "https://github.com/LahThan/Simbol/blob/e967572ad97bb9603cfda3a7a406130432229cdf/res/qris.png";
+pub const SPONSOR: &str = "https://heylink.me/Thann/";
 /// Where the newest release keeps its files. Set while building to try
 /// updates without GitHub.
 const FEED: &str = match option_env!("SIMBOL_FEED") {

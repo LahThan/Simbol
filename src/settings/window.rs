@@ -648,12 +648,7 @@ impl Win {
             }
             Hit::ForgetBackup => backup::forget(),
             Hit::Project => shell_open(crate::update::PAGE),
-            Hit::Support => {
-                let file = std::env::temp_dir().join("simbol-qris.png");
-                if std::fs::write(&file, include_bytes!("../../res/qris.png")).is_ok() {
-                    shell_open(&file.to_string_lossy());
-                }
-            }
+            Hit::Support => shell_open(crate::update::SPONSOR),
             Hit::Channel => shell_open(crate::update::CHANNEL),
             Hit::CheckUpdate => crate::update::check_now(),
             Hit::InstallUpdate => crate::update::ask_install(),
@@ -1313,9 +1308,9 @@ const BUTTON_GAP: f32 = 10.0;
 const BUTTON_ROW: f32 = 40.0;
 
 /// The buttons under the version.
-fn update_buttons(status: &Status) -> [(&'static str, Hit); 4] {
+fn update_buttons(status: &Status) -> [(&'static str, Hit); 3] {
     let (_, label, hit) = update_words(status);
-    [(label, hit), (tr("Project page"), Hit::Project), ("YouTube", Hit::Channel), (tr("Support Simbol"), Hit::Support)]
+    [(label, hit), (tr("Project page"), Hit::Project), (tr("Support Simbol"), Hit::Support)]
 }
 
 /// Which line each button goes on in a card `w` wide. The widths are
@@ -1564,10 +1559,10 @@ mod tests {
 
     #[test]
     fn buttons_that_dont_fit_go_on_the_next_line() {
-        let labels = ["Check for updates", "Project page", "YouTube", "Support Simbol"];
-        assert_eq!(button_rows(&labels, 900.0), [0, 0, 0, 0]);
-        assert_eq!(button_rows(&labels, 460.0), [0, 0, 0, 1]);
-        assert_eq!(button_rows(&labels, 10.0), [0, 1, 2, 3], "one a line at worst, never an empty line");
+        let labels = ["Check for updates", "Project page", "Support Simbol"];
+        assert_eq!(button_rows(&labels, 900.0), [0, 0, 0]);
+        assert_eq!(button_rows(&labels, 460.0), [0, 0, 0]);
+        assert_eq!(button_rows(&labels, 10.0), [0, 1, 2], "one a line at worst, never an empty line");
     }
 
     #[test]

@@ -68,10 +68,11 @@ pub enum Lang {
     Vi,
     Tr,
     He,
+    Id,
 }
 
 impl Lang {
-    pub const ALL: [Lang; 14] = [Lang::En, Lang::PtBr, Lang::ZhCn, Lang::ZhTw, Lang::Es, Lang::Fr, Lang::De, Lang::Hi, Lang::Ja, Lang::Ko, Lang::Ru, Lang::Vi, Lang::Tr, Lang::He];
+    pub const ALL: [Lang; 15] = [Lang::En, Lang::PtBr, Lang::ZhCn, Lang::ZhTw, Lang::Es, Lang::Fr, Lang::De, Lang::Hi, Lang::Ja, Lang::Ko, Lang::Ru, Lang::Vi, Lang::Tr, Lang::He, Lang::Id];
 
     /// Its value for `general.language`.
     pub fn code(self) -> &'static str {
@@ -90,6 +91,7 @@ impl Lang {
             Lang::Vi => "vi",
             Lang::Tr => "tr",
             Lang::He => "he",
+            Lang::Id => "id",
         }
     }
 
@@ -110,6 +112,7 @@ impl Lang {
             Lang::Vi => "Tiếng Việt",
             Lang::Tr => "Türkçe",
             Lang::He => "עברית",
+            Lang::Id => "Bahasa Indonesia",
         }
     }
 
@@ -131,6 +134,7 @@ impl Lang {
             Lang::Vi => "vi-VN",
             Lang::Tr => "tr-TR",
             Lang::He => "he-IL",
+            Lang::Id => "id-ID",
         }
     }
 
@@ -156,6 +160,7 @@ impl Lang {
             Lang::Vi => include_bytes!(concat!(env!("OUT_DIR"), "/vi.packed")),
             Lang::Tr => include_bytes!(concat!(env!("OUT_DIR"), "/tr.packed")),
             Lang::He => include_bytes!(concat!(env!("OUT_DIR"), "/he.packed")),
+            Lang::Id => include_bytes!(concat!(env!("OUT_DIR"), "/id.packed")),
         };
         match pack::unpack(packed).map(String::from_utf8) {
             Some(Ok(text)) => text.leak(),
@@ -232,6 +237,7 @@ pub fn from_locale(name: &str) -> Option<Lang> {
         "tr" => Lang::Tr,
         // "iw" is Hebrew's old code, which some systems still give.
         "he" | "iw" => Lang::He,
+        "id" | "in" => Lang::Id,
         _ => return None,
     })
 }
